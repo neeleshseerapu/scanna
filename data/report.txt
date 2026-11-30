@@ -1,7 +1,7 @@
-scan at 2026-11-29 20:50 UTC
-total 2191 (swe 1595, ml 596, web finds 0, added from candidates 0)
+scan at 2026-11-30 03:40 UTC
+total 2190 (swe 1594, ml 596, web finds 0, added from candidates 0)
 posted in last 24h: 0
-sources: SimplifyJobs list 810/1414; ATS feed (zshah101) 263/922; Vansh & Ouckah list 862/2007; SpeedyApply SWE list 124/832; SpeedyApply AI list 85/854; Jobright SWE list 28/100; Zapply list 19/198
+sources: SimplifyJobs list 810/1414; ATS feed (zshah101) 263/922; Vansh & Ouckah list 861/2007; SpeedyApply SWE list 124/832; SpeedyApply AI list 85/854; Jobright SWE list 28/100; Zapply list 19/198
 
 TOP NEW (last 72h) — score | company | title | location | url
 49 | BetaNXT | Intern - Cloud &Technology Infrastructure | Cary, NC | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=624270
