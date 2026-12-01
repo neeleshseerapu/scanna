@@ -1,24 +1,48 @@
-scan at 2026-11-30 03:40 UTC
-total 2190 (swe 1594, ml 596, web finds 0, added from candidates 0)
-posted in last 24h: 0
-sources: SimplifyJobs list 810/1414; ATS feed (zshah101) 263/922; Vansh & Ouckah list 861/2007; SpeedyApply SWE list 124/832; SpeedyApply AI list 85/854; Jobright SWE list 28/100; Zapply list 19/198
+scan at 2026-12-01 03:04 UTC
+total 2171 (swe 1588, ml 583, web finds 0, added from candidates 0)
+posted in last 24h: 18
+sources: SimplifyJobs list 800/1407; ATS feed (zshah101) 261/918; Vansh & Ouckah list 852/1991; SpeedyApply SWE list 122/817; SpeedyApply AI list 84/840; Jobright SWE list 30/100; Zapply list 22/197
 
 TOP NEW (last 72h) — score | company | title | location | url
-49 | BetaNXT | Intern - Cloud &Technology Infrastructure | Cary, NC | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=21b5e71b-5e64-4d33-b8de-26ea145e664a&jobId=624270
+74 | Toyota Research Institute | Robotics Intern - Mobile Manipulation | Los Altos, CA | https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply
+66 | Intuitive Surgical | AI/ML Engineer Intern | Sunnyvale, CA | https://jobs.smartrecruiters.com/Intuitive/744000164381059
+66 | CrowdStrike | AI Research Intern - Launch | Austin, TX, Redmond, WA | https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599
+66 | Gusto | Software Engineer Intern | SF, NYC | https://job-boards.greenhouse.io/gusto/jobs/8415853
+66 | Solidigm | AI Software Engineer Intern | San Jose, CA | https://go.vansh.nyc/1Na
+64 | Cisco | Data Engineer I Intern | Research Triangle Park, NC | https://go.vansh.nyc/1Mm
+64 | Activision Blizzard | Site Reliability Engineering Intern | Irvine, CA | https://go.vansh.nyc/1My
+62 | Nightwing | Cyber Engineering Intern | Greenville, SC | https://go.vansh.nyc/1Mj
+62 | Jabil | Cybersecurity Incident Response (CIRT) Intern | St. Petersburg, FL, Tampa, FL | https://go.vansh.nyc/1Ml
+62 | Blue Cross and Blue Shield of Kansas | Cyber Security/IAM Intern | Topeka, KS | https://go.vansh.nyc/1Nd
+62 | Blue Cross and Blue Shield of Kansas | Cyber Security Intern | Topeka, KS | https://go.vansh.nyc/1Ne
+60 | Thrivent | Junior Associate Software Engineer Intern | Remote (US), United States | https://go.vansh.nyc/1Mq
+60 | KLA | Engineering AI Analytics for Robotics Intern | Milpitas, CA | https://go.vansh.nyc/1N3
+59 | Ralliant | Software Platform Engineer Intern | Beaverton, OR | https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11321
+56 | Ralliant | Software Engineer Intern | Beaverton, OR | https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11320
+56 | Uber Freight | Software Engineer Intern - Summer 2027 | Chicago, IL | https://job-boards.greenhouse.io/uberfreight/jobs/5476043008
+56 | Nucor | Software Engineer Intern | Rock Hill, SC | https://go.vansh.nyc/1Mc
+56 | RTX | Software Development Intern | Tewksbury, MA | https://go.vansh.nyc/1Mf
+56 | Trimble | Software Engineering Intern | Portsmouth, NH | https://go.vansh.nyc/1Mr
+52 | Nightwing Intelligence Solutions | Cyber Engineer Intern | Sterling, VA | https://nwis.wd12.myworkdayjobs.com/NW/job/VA543-22270-Pacific-Boulevard-Sterling-VA/Cyber-Engineering-Internship_JR102294
+52 | Nightwing Intelligence Solutions | Cyber Engineering Intern | Greenville, SC | https://nwis.wd12.myworkdayjobs.com/NW/job/SC102-10-Patewood-Drive-Suite-200-Greenville-SC/Cyber-Engineering-Intern_JR102293
+52 | Thornton Tomasetti | AI & Computer Vision Intern | NYC | https://tt.wd503.myworkdayjobs.com/thorntontomasetti/job/New-York-NY-USA/AI---Computer-Vision-Intern_R7675
+52 | Jabil | Product Verification Test Engineering Intern | St. Petersburg/Tampa, FL | https://zapply.jobs/l/d/workday-jabil-jabil-careers-J2473081
+52 | Texas Instruments | Product/Test Engineering Intern | Dallas, TX | https://zapply.jobs/l/d/oracle-texas-instruments-25019774
+50 | CareSource | Software Engineer Intern | Remote (US) | https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Software-Engineer_R14137
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
-d6a99a51c966d9 | NVIDIA | Research and Engineering Intern, Agentic Systems Intelligence – Summer 2027 | https://jobright.ai/jobs/info/6b07639708b131a5c657a0ef
+9e3800c44a6c6e | Toyota Research Institute | Robotics Intern - Mobile Manipulation | https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply
+9acc1c1926ed6a | Intuitive Surgical | AI/ML Engineer Intern | https://jobs.smartrecruiters.com/Intuitive/744000164381059
+a1f7ee98b40cb9 | CrowdStrike | AI Research Intern - Launch | https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/AI-Research-Launch-Intern_R30599
+4f3c6418fc4728 | Gusto | Software Engineer Intern | https://job-boards.greenhouse.io/gusto/jobs/8415853
+3dd955a5627db0 | Solidigm | AI Software Engineer Intern | https://go.vansh.nyc/1Na
+be78fefe9b5bb2 | Cisco | Data Engineer I Intern | https://go.vansh.nyc/1Mm
+d5d83544866fff | Activision Blizzard | Site Reliability Engineering Intern | https://go.vansh.nyc/1My
 c9b45747ace1b7 | NVIDIA | Accounting AI Solution Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1
 8965e2834289bc | NVIDIA | Finance AI Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131
 9e05d9cdc2cad7 | NVIDIA | Developer Technology Intern, AI | https://go.vansh.nyc/1Im
-24016be5f58453 | Coinbase | Security Engineer Intern | https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869
-59bff9c0272244 | TikTok | Recommendation Architecture AI/ML Infrastructure Engineer Intern, Data-Arch-TikTok Live | https://go.vansh.nyc/18h
-5af75bdd9e02e1 | Amazon | Software Development Engineer Intern - Artificial General Intelligence | https://amazon.jobs/en/jobs/10606968/software-development-engineer-intern-artificial-general-intelligence-summer-2027
-89f9ae0d9d8644 | Amazon | Front-End Engineer Intern | https://amazon.jobs/en/jobs/10609992/front-end-engineer-internship-2027-us
-7e0f0b84834047 | NVIDIA | Software Engineer Intern - Simulation Technology | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Software-Engineering-Intern--Simulation-Technology---Summer-2027_JR2029531
-c55ec157cdc3db | NVIDIA | Developer Technology Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Developer-Technology-Intern--AI---Summer-2027_JR2030178
-879bc246283e7d | ByteDance | Agent Evaluation & Evolution Machine Learning Engineer Intern, AML-Ark-US | https://go.vansh.nyc/14f
-3bca2d4b2445c9 | Microsoft | Research Intern, AI/Machine Learning Numerics & Efficiency | https://go.vansh.nyc/1Dx
-d185ef94512572 | NVIDIA | Finance AI Engineering Intern | https://go.vansh.nyc/1Eh
-a58f97d204054c | Microsoft | Research Intern - Data Center and AI Networking | https://apply.careers.microsoft.com/careers/job/1970393557075457
-becf934413e5d9 | Ramp | Software Engineering Intern, Backend | https://jobright.ai/jobs/info/6ab4719f7bd0813713317a30
+ecff08e20448b8 | Nightwing | Cyber Engineering Intern | https://go.vansh.nyc/1Mj
+1b7f4e39f5c41b | Jabil | Cybersecurity Incident Response (CIRT) Intern | https://go.vansh.nyc/1Ml
+8fd4ef15a45fe0 | Blue Cross and Blue Shield of Kansas | Cyber Security/IAM Intern | https://go.vansh.nyc/1Nd
+6691d267a536f9 | Blue Cross and Blue Shield of Kansas | Cyber Security Intern | https://go.vansh.nyc/1Ne
+0e91138967b038 | Thrivent | Junior Associate Software Engineer Intern | https://go.vansh.nyc/1Mq
