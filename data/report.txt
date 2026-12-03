@@ -1,48 +1,48 @@
-scan at 2026-12-02 11:14 UTC
-total 2168 (swe 1577, ml 591, web finds 0, added from candidates 0)
-posted in last 24h: 32
-sources: SimplifyJobs list 805/1416; ATS feed (zshah101) 261/918; Vansh & Ouckah list 859/2033; SpeedyApply SWE list 117/804; SpeedyApply AI list 87/825; Jobright SWE list 24/100; Zapply list 15/197
+scan at 2026-12-03 15:16 UTC
+total 2170 (swe 1584, ml 586, web finds 0, added from candidates 0)
+posted in last 24h: 12
+sources: SimplifyJobs list 801/1404; ATS feed (zshah101) 259/918; Vansh & Ouckah list 877/2104; SpeedyApply SWE list 117/793; SpeedyApply AI list 85/832; Jobright SWE list 15/100; Zapply list 16/197
 
 TOP NEW (last 72h) — score | company | title | location | url
-87 | Skydio | Autonomy Engineer Intern - Autonomy Infrastructure - Systems and Tools - 2027 - HQ | San Mateo, CA | https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb
-75 | T-Mobile | AI Platform Engineering Intern | Atlanta, GA, Frisco, TX | https://go.vansh.nyc/1Ok
-72 | Centene Corporation | Undergraduate Security Engineering Intern, AI & Automation | Remote (US), United States | https://go.vansh.nyc/1O4
-72 | Centene Corporation | Undergraduate AI Security & Security Architecture Intern | Remote (US), United States | https://go.vansh.nyc/1O8
-72 | Proofpoint | Software Engineering Intern, Agentic Security | Sunnyvale, CA | https://go.vansh.nyc/1On
-70 | Robinhood | Software Engineer Intern - iOS | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8417735
-70 | ByteDance | Software Engineer Intern, CIS | San Jose, CA | https://go.vansh.nyc/1Nj
-70 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | https://go.vansh.nyc/1No
-70 | Robinhood | Software Engineering Intern, iOS | Menlo Park, CA | https://go.vansh.nyc/1Np
-69 | Samsung Semiconductor | AI Storage Systems Engineering Intern | San Jose, CA | https://go.vansh.nyc/1Oz
-67 | Anyware Robotics | Robotics Infrastructure Software Intern | Fremont, CA | https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-dc52724f-b401-447c-90ba-07c04b433bde
-66 | T-Mobile | Site Reliability Engineering Intern, Supply Chain Technology | Atlanta, GA | https://go.vansh.nyc/1O1
-66 | Centene Corporation | Undergraduate Firewall Security Engineer Intern | Remote (US), United States | https://go.vansh.nyc/1O7
-66 | Hook Music | AI Music Research Intern | Remote (US), United States | https://go.vansh.nyc/1OQ
-66 | NVIDIA | Hardware Applications Engineering Intern - Physical AI - Summer 2027 | Santa Clara, CA | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120
-66 | Bosch | Creative Intern - AI + Automation - Summer 2027 - Diablo Tools | Atlanta, GA | https://jobs.smartrecruiters.com/BoschGroup/744000164346496-creative-intern-ai-automation-summer-2027-diablo-tools?oga=true
-66 | Bosch | Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools | Atlanta, GA | https://jobs.smartrecruiters.com/BoschGroup/744000164349935-digital-design-intern-ai-automation-summer-2027-diablo-tools?oga=true
-66 | Bosch | Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools | Atlanta, GA | https://jobs.smartrecruiters.com/BoschGroup/744000164350259-video-production-intern-ai-automation-summer-2027-diablo-tools?oga=true
-64 | Toyota Research Institute | Robotics Intern - Mobile Manipulation | Los Altos, CA | https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply
-64 | Rodriguez Services | Full-Stack Software Engineer Intern | Remote (US), United States | https://go.vansh.nyc/1NM
-64 | Calpion/Plutus Health | AI Engineering Intern, Python & Agentic AI | Dallas, TX | https://go.vansh.nyc/1OS
-64 | NVIDIA | Developer Relationship Management Intern - NVIDIA DRIVE Automotive - Summer 2027 | Santa Clara, CA | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332
-64 | NVIDIA | Business Operations Innovation Intern - Software and Services Operations - 2027 | Santa Clara, CA | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794
-62 | CME Group | Cyber Defense Monitoring Intern | Chicago, IL | https://go.vansh.nyc/1NG
-62 | Verizon | Verizon Consumer Group: AI Transformation - Retail Ops & Customer Care Summer 2027 Internship | Basking Ridge, NJ | https://verizon.wd12.myworkdayjobs.com/en-US/verizon-careers/job/Basking-Ridge-New-Jersey/Verizon-Consumer-Group--AI-Transformation---Retail-Ops---Customer-Care-Summer-2027-Internship_R-1104280
+83 | Tesla | CAE Engineer Intern - Drive Systems | Palo Alto, CA | https://www.tesla.com/careers/search/job/291767
+77 | Skydio | Autonomy Engineer Intern - Autonomy Infrastructure - Systems and Tools - 2027 - HQ | San Mateo, CA | https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb
+76 | Palantir | Forward Deployed Software Engineer Intern, US Government | Washington, DC | https://go.vansh.nyc/1PQ
+74 | Rivian | Data Engineering Intern - AI & Analytics - May/June - December 2027 | Palo Alto, CA +1 | https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c
+67 | Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected Systems | Palo Alto, CA, Irvine, CA | https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true
+65 | T-Mobile | AI Platform Engineering Intern | Atlanta, GA, Frisco, TX | https://go.vansh.nyc/1Ok
+65 | Northrop Grumman | 2027 Cyber Systems Engineer Intern-Tampa FL | Tampa, Florida | https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249196
+65 | Micron | Intern - AI Engineer Platform | Boise, Idaho, United States of... | https://zapply.jobs/l/d/eightfold-micron-45166482
+64 | Robinhood | Software Engineer Intern - iOS | Menlo Park, CA | https://boards.greenhouse.io/robinhood/jobs/8417735
+64 | ByteDance | Software Engineer Intern, CIS | San Jose, CA | https://go.vansh.nyc/1Nj
+64 | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | Redmond, WA | https://go.vansh.nyc/1No
+64 | Robinhood | Software Engineering Intern, iOS | Menlo Park, CA | https://go.vansh.nyc/1Np
+62 | Centene Corporation | Undergraduate Security Engineering Intern, AI & Automation | Remote (US), United States | https://go.vansh.nyc/1O4
+62 | Centene Corporation | Undergraduate AI Security & Security Architecture Intern | Remote (US), United States | https://go.vansh.nyc/1O8
+62 | Proofpoint | Software Engineering Intern, Agentic Security | Sunnyvale, CA | https://go.vansh.nyc/1On
+62 | Ericsson | Cybersecurity Intern | Plano, TX | https://go.vansh.nyc/1Pp
+60 | GoFundMe | Software Engineer Intern | San Francisco, CA | https://go.vansh.nyc/1PN
+60 | Diamond Foundry | Front End Engineering Team Intern | California | https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85
+60 | Bosch | Creative Intern - AI + Automation - Summer 2027 - Diablo Tools | Atlanta, GA | https://jobs.smartrecruiters.com/BoschGroup/744000164346496-creative-intern-ai-automation-summer-2027-diablo-tools?oga=true
+60 | Bosch | Digital Design Intern - AI + Automation - Summer 2027 - Diablo Tools | Atlanta, GA | https://jobs.smartrecruiters.com/BoschGroup/744000164349935-digital-design-intern-ai-automation-summer-2027-diablo-tools?oga=true
+60 | Bosch | Video Production Intern - AI & Automation - Summer 2027 - Diablo Tools | Atlanta, GA | https://jobs.smartrecruiters.com/BoschGroup/744000164350259-video-production-intern-ai-automation-summer-2027-diablo-tools?oga=true
+59 | Staples | Software Engineer Intern - Enterprise Product & Pricing Platforms | Framingham, MA | https://fa-exhh-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/StaplesInc/job/78151
+59 | Samsung Semiconductor | AI Storage Systems Engineering Intern | San Jose, CA | https://go.vansh.nyc/1Oz
+58 | Toyota Research Institute | Robotics Intern - Mobile Manipulation | Los Altos, CA | https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72/apply
+57 | Anyware Robotics | Robotics Infrastructure Software Intern | Fremont, CA | https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-dc52724f-b401-447c-90ba-07c04b433bde
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
+05bfeeec6ee294 | Tesla | CAE Engineer Intern - Drive Systems | https://www.tesla.com/careers/search/job/291767
 0b56527c75e595 | Skydio | Autonomy Engineer Intern - Autonomy Infrastructure - Systems and Tools - 2027 - HQ | https://jobs.ashbyhq.com/skydio/ec82eb16-a5b4-46e7-827a-326b33d7d2cb
+ece8d068a77646 | Palantir | Forward Deployed Software Engineer Intern, US Government | https://go.vansh.nyc/1PQ
+f2b92ccdb8a857 | Rivian | Data Engineering Intern - AI & Analytics - May/June - December 2027 | https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c
+29b2186e3bf524 | Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected Systems | https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true
 802a750e578515 | T-Mobile | AI Platform Engineering Intern | https://go.vansh.nyc/1Ok
-58ccccecefc00f | Centene Corporation | Undergraduate Security Engineering Intern, AI & Automation | https://go.vansh.nyc/1O4
-d655dbf4d126ba | Centene Corporation | Undergraduate AI Security & Security Architecture Intern | https://go.vansh.nyc/1O8
-8b1475182ddc89 | Proofpoint | Software Engineering Intern, Agentic Security | https://go.vansh.nyc/1On
+8df2a7df86dcc9 | Northrop Grumman | 2027 Cyber Systems Engineer Intern-Tampa FL | https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249196
+be382a72c83b28 | Micron | Intern - AI Engineer Platform | https://zapply.jobs/l/d/eightfold-micron-45166482
 39d4ae89bc5c04 | Robinhood | Software Engineer Intern - iOS | https://boards.greenhouse.io/robinhood/jobs/8417735
 eb70b94733eee8 | ByteDance | Software Engineer Intern, CIS | https://go.vansh.nyc/1Nj
 f45152c27fa51f | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | https://go.vansh.nyc/1No
 8d59aa8c95751d | Robinhood | Software Engineering Intern, iOS | https://go.vansh.nyc/1Np
-ada75a0bd0ba8a | Samsung Semiconductor | AI Storage Systems Engineering Intern | https://go.vansh.nyc/1Oz
-195228306377ff | Anyware Robotics | Robotics Infrastructure Software Intern | https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-dc52724f-b401-447c-90ba-07c04b433bde
-43ecabf74ac716 | T-Mobile | Site Reliability Engineering Intern, Supply Chain Technology | https://go.vansh.nyc/1O1
-26f441cf994fea | Centene Corporation | Undergraduate Firewall Security Engineer Intern | https://go.vansh.nyc/1O7
-cab797a4f2159a | Hook Music | AI Music Research Intern | https://go.vansh.nyc/1OQ
-6f78aa603131b3 | NVIDIA | Hardware Applications Engineering Intern - Physical AI - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120
+58ccccecefc00f | Centene Corporation | Undergraduate Security Engineering Intern, AI & Automation | https://go.vansh.nyc/1O4
+d655dbf4d126ba | Centene Corporation | Undergraduate AI Security & Security Architecture Intern | https://go.vansh.nyc/1O8
+8b1475182ddc89 | Proofpoint | Software Engineering Intern, Agentic Security | https://go.vansh.nyc/1On
