@@ -1,48 +1,48 @@
-scan at 2026-12-04 11:13 UTC
-total 2081 (swe 1531, ml 550, web finds 0, added from candidates 0)
+scan at 2026-12-04 21:08 UTC
+total 2079 (swe 1535, ml 544, web finds 0, added from candidates 0)
 posted in last 24h: 16
-sources: SimplifyJobs list 693/1277; ATS feed (zshah101) 261/925; Vansh & Ouckah list 915/2111; SpeedyApply SWE list 113/793; SpeedyApply AI list 78/832; Jobright SWE list 5/100; Zapply list 16/197
+sources: SimplifyJobs list 687/1268; ATS feed (zshah101) 261/922; Vansh & Ouckah list 916/2108; SpeedyApply SWE list 111/775; SpeedyApply AI list 76/834; Jobright SWE list 15/100; Zapply list 13/197
 
 TOP NEW (last 72h) — score | company | title | location | url
+86 | TikTok | Partnership Management Project Intern - AI Data Service and Operations - 2027 Start - Project Intern - TikTok AI Data Service and Operations | San Jose, CA | https://lifeattiktok.com/search/7715237359910291717
 80 | Tesla | Software Engineer Intern - Robotaxi | Austin, TX | https://www.tesla.com/careers/search/job/291830
-74 | Rivian | Data Engineering Intern - AI & Analytics - May/June - December 2027 | Palo Alto, CA +1 | https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c
 73 | Tesla | CAE Engineer Intern - Drive Systems | Palo Alto, CA | https://www.tesla.com/careers/search/job/291767
+72 | Visa | Associate Cybersecurity Engineer Intern | Ashburn, VA | https://go.vansh.nyc/1Sj
 66 | Palantir | Forward Deployed Software Engineer Intern, US Government | Washington, DC | https://go.vansh.nyc/1PQ
-62 | Space Dynamics Laboratory | Applied Scientific AI and Machine Learning Intern | Albuquerque, NM | https://spacedynamicslaboratory.applytojob.com/apply/12Ad71yAJ9/Applied-Scientific-AI-Machine-Learning-Internship
-62 | Solidigm | AI Software Engineer Intern | Longmont, CO | https://go.vansh.nyc/1Rr
-62 | Northrop Grumman | 2027 Test Engineering Intern - Promontory UT | Corinne, Utah | https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263029
-62 | Visa | Associate Cybersecurity Engineer, Intern - 2027 Ashburn VA | Ashburn, VA | https://zapply.jobs/l/d/workday-visa-visa-REF091284W
-60 | JPL | Interactive / Web Development Intern | Harrisburg, PA | https://go.vansh.nyc/1RC
-60 | Diamond Foundry | Front End Engineering Team Intern | California | https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85
-60 | Twitch Interactive, Inc. | Software Engineering Intern | San Francisco, CA | https://zapply.jobs/l/d/amazon-de8af805-4809-4c2f-893b-9e34ab68bcdd
+64 | Rivian | Software Engineering Intern - Vehicle Controls - May/June - December 2027 | Irvine, CA +1 | https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4
+64 | Rivian | Data Engineering Intern - AI & Analytics - May/June - December 2027 | Palo Alto, CA +1 | https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c
+60 | Twitch Interactive, Inc. | Software Engineering Intern | San Francisco, CA | https://zapply.jobs/l/d/amazon-09714983-0330-4c61-ad4a-e756cc5c857c
 59 | Northrop Grumman | Computer Systems Analyst Intern | Linthicum Heights, MD | https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887
 59 | T-Mobile | AI Platform Engineering Intern | Atlanta, GA, Frisco, TX | https://go.vansh.nyc/1Ok
 59 | Micron | Intern - AI Engineer Platform | Boise, Idaho, United States of... | https://zapply.jobs/l/d/eightfold-micron-45166482
 57 | Rivian and Volkswagen Group Technologies | Software Engineer Intern - Connected Systems | Palo Alto, CA, Irvine, CA | https://jobs.ashbyhq.com/rivianvw.tech/220a440e-5298-4450-a00d-a4fb6391c1d6/application?embed=true
-57 | Anyware Robotics | Robotics Infrastructure Software Intern | Fremont, CA | https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-dc52724f-b401-447c-90ba-07c04b433bde
-56 | iCapital Network | Pre-Investments Technology Intern | NYC | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958692002
 56 | Sonatype | Software Engineer Intern | Atlanta, GA | https://jobs.lever.co/sonatype/304ed253-5aa5-446d-b644-491cf80d28eb/apply
 56 | Synopsys | Research and Development Intern | Marlborough, MA | https://synopsys.avature.net/careers/JobDetail/19962
 56 | Proofpoint | AI GTM Engineer Intern - Marketing Intelligence | Sunnyvale, CA | https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-GTM-Engineer-Intern---Marketing-Intelligence_R15080
-56 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO | https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165163229
+56 | Chick-fil-A | Digital Transformation and Technology Software Engineer Intern - Summer 2027 | Atlanta, GA | https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us
+56 | CareBridge | Engineering Intern | Indianapolis, IN, Richmond, VA | https://elevancehealth.wd1.myworkdayjobs.com/ANT/job/GA-ATLANTA-740-W-PEACHTREE-ST-NW/Engineering-Undergraduate-Intern---Summer-2027_JR209081-2
+56 | Ralliant | Software Engineer Intern | Beaverton, OR | https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383
 56 | Centene Corporation | Undergraduate Security Engineering Intern, AI & Automation | Remote (US), United States | https://go.vansh.nyc/1O4
 56 | Centene Corporation | Undergraduate AI Security & Security Architecture Intern | Remote (US), United States | https://go.vansh.nyc/1O8
 56 | Proofpoint | Software Engineering Intern, Agentic Security | Sunnyvale, CA | https://go.vansh.nyc/1On
 56 | Invitation Homes | Software Engineering Intern | Dallas, TX | https://go.vansh.nyc/1Sb
+56 | I 3 Corps | Software Engineering Intern | Huntsville, AL | https://go.vansh.nyc/1Sg
+56 | Arkansas Blue Cross | Enterprise System Team Developer Intern | Little Rock, AR | https://go.vansh.nyc/1Sm
+56 | Arete | Science & Software Development Intern | Falls Church, VA | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=ed4b889e-3beb-433a-9b2c-7258324f6a83&jobId=586110
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
+7d63c3397cf1e7 | TikTok | Partnership Management Project Intern - AI Data Service and Operations - 2027 Start - Project Intern - TikTok AI Data Service and Operations | https://lifeattiktok.com/search/7715237359910291717
 87c705fbfe069b | Tesla | Software Engineer Intern - Robotaxi | https://www.tesla.com/careers/search/job/291830
-f2b92ccdb8a857 | Rivian | Data Engineering Intern - AI & Analytics - May/June - December 2027 | https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c
 05bfeeec6ee294 | Tesla | CAE Engineer Intern - Drive Systems | https://www.tesla.com/careers/search/job/291767
+47b3f9b51761ea | Visa | Associate Cybersecurity Engineer Intern | https://go.vansh.nyc/1Sj
 ece8d068a77646 | Palantir | Forward Deployed Software Engineer Intern, US Government | https://go.vansh.nyc/1PQ
-7318898555313d | Space Dynamics Laboratory | Applied Scientific AI and Machine Learning Intern | https://spacedynamicslaboratory.applytojob.com/apply/12Ad71yAJ9/Applied-Scientific-AI-Machine-Learning-Internship
-92ec8d67381058 | Solidigm | AI Software Engineer Intern | https://go.vansh.nyc/1Rr
-d644018a7e51a5 | Northrop Grumman | 2027 Test Engineering Intern - Promontory UT | https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10263029
-6f8696fc4b2c7c | Visa | Associate Cybersecurity Engineer, Intern - 2027 Ashburn VA | https://zapply.jobs/l/d/workday-visa-visa-REF091284W
-9e35dee0d1925e | TikTok | Frontend Engineer Intern (Ads Interface) - 2027 Summer | https://jobright.ai/jobs/info/6b073ed16c5083822fdc81e5
-20a02cd3e29a73 | JPL | Interactive / Web Development Intern | https://go.vansh.nyc/1RC
-8a04d0826e0428 | Diamond Foundry | Front End Engineering Team Intern | https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85
-c8402367355d60 | Twitch Interactive, Inc. | Software Engineering Intern | https://zapply.jobs/l/d/amazon-de8af805-4809-4c2f-893b-9e34ab68bcdd
+c3d4b7f35c0bfd | Rivian | Software Engineering Intern - Vehicle Controls - May/June - December 2027 | https://jobs.ashbyhq.com/rivianvw.tech/45c38077-8bc0-43d2-aae6-e4602a7102d4
+f2b92ccdb8a857 | Rivian | Data Engineering Intern - AI & Analytics - May/June - December 2027 | https://jobs.ashbyhq.com/rivianvw.tech/bd4056f5-e391-4d27-9314-70122a4fa34c
+24ee1c791df873 | Twitch Interactive, Inc. | Software Engineering Intern | https://zapply.jobs/l/d/amazon-09714983-0330-4c61-ad4a-e756cc5c857c
 d4d26a0fbf8369 | Northrop Grumman | Computer Systems Analyst Intern | https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Maryland-Linthicum/XMLNAME-2027-Computer-Systems-Analyst-Intern---Baltimore-MD_R10262887
 802a750e578515 | T-Mobile | AI Platform Engineering Intern | https://go.vansh.nyc/1Ok
 6f78aa603131b3 | NVIDIA | Hardware Applications Engineering Intern - Physical AI - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120
+be382a72c83b28 | Micron | Intern - AI Engineer Platform | https://zapply.jobs/l/d/eightfold-micron-45166482
+c9b45747ace1b7 | NVIDIA | Accounting AI Solution Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1
+8965e2834289bc | NVIDIA | Finance AI Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131
+39d4ae89bc5c04 | Robinhood | Software Engineer Intern - iOS | https://boards.greenhouse.io/robinhood/jobs/8417735
