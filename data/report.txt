@@ -1,48 +1,48 @@
-scan at 2026-12-07 03:46 UTC
-total 2135 (swe 1563, ml 572, web finds 0, added from candidates 0)
-posted in last 24h: 1
-sources: SimplifyJobs list 772/1370; ATS feed (zshah101) 256/916; Vansh & Ouckah list 896/2147; SpeedyApply SWE list 111/763; SpeedyApply AI list 77/825; Jobright SWE list 15/99; Zapply list 8/177
+scan at 2026-12-08 02:30 UTC
+total 2142 (swe 1563, ml 579, web finds 0, added from candidates 0)
+posted in last 24h: 18
+sources: SimplifyJobs list 769/1360; ATS feed (zshah101) 256/919; Vansh & Ouckah list 903/2159; SpeedyApply SWE list 110/763; SpeedyApply AI list 79/825; Jobright SWE list 18/99; Zapply list 7/195
 
 TOP NEW (last 72h) — score | company | title | location | url
-70 | TikTok | Product Operations Project Intern - Search Model Data - 2027 Start - Project Intern - TikTok AI Data Service and Operations - 2027 Start | San Francisco, CA | https://lifeattiktok.com/search/7715247750312544517
-70 | TikTok | Partnership Management Project Intern - AI Data Service and Operations - 2027 Start - Project Intern - TikTok AI Data Service and Operations | San Jose, CA | https://lifeattiktok.com/search/7715237359910291717
-64 | Tesla | Service Engineer Intern - Product Support Engineer - Service Engineering | Palo Alto, CA | https://www.tesla.com/careers/search/job/292179
-56 | SemiAnalysis | AI Tokenomics Intern | San Francisco, CA | https://go.vansh.nyc/1TB
-52 | Capital Blue Cross | AI-Assisted Development Intern | Harrisburg, PA | https://go.vansh.nyc/1Tx
-52 | Lindsay | Cybersecurity Intern | Omaha, NE | https://go.vansh.nyc/1TE
-52 | Rockwell Automation | Co-op - Embedded Software Engineer - Jun - Dec 2027 | United States | https://rockwellautomation.wd1.myworkdayjobs.com/en-US/external_rockwell_automation/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473-1
-50 | ING | Internship - Innovation - AI & Automation | Waco, TX +1 | https://ing.wd3.myworkdayjobs.com/en-US/icsgblcor/job/ACT-Amsterdam---Acanthus/Internship---Innovation---AI---Automation_REQ-10125741
-50 | Trek Bicycle | AI Automation Initiatives Intern | Waterloo, WI | https://trekbikes.wd1.myworkdayjobs.com/en-US/trek/job/Waterloo-Wisconsin/AI-Automation-Initiatives-Intern_Trek116088
-46 | McKinstry | AI Software Development Intern | Seattle, WA | https://jobs.jobvite.com/mckinstry/job/oVobBfwP?nl=1&nl=1&fr=false
-46 | McKinstry | AI Intern | Seattle, WA | https://jobs.jobvite.com/mckinstry/job/olobBfwf?nl=1&nl=1&fr=false
-46 | TerraPower | AI Developer Intern - HR Technology & Workforce Intelligence | Bellevue, WA | https://job-boards.greenhouse.io/terrapowerllc/jobs/4535157009
-46 | TerraPower | AI Developer Intern - Finance | Bellevue, WA | https://job-boards.greenhouse.io/terrapowerllc/jobs/4535287009
-46 | Seven Research | Machine Learning Engineer Intern | NYC | https://job-boards.greenhouse.io/sevenresearch/jobs/5503416008
-46 | ATSG | Cybersecurity Intern, ATG | Wilmington, OH | https://go.vansh.nyc/1Sw
-46 | McKinstry | Software Development Intern, AI | Seattle, WA | https://go.vansh.nyc/1SL
-46 | North Carolina's Electric Cooperatives | Cybersecurity Intern | Raleigh, NC | https://go.vansh.nyc/1SR
-46 | TerraPower | AI Developer Intern, HR Technology and Workforce Intelligence | Bellevue, WA | https://go.vansh.nyc/1SX
-46 | RGA Reinsurance Company | Global Technology Intern | Creve Coeur, MO | https://go.vansh.nyc/1Tr
-46 | Americo: We’re in this for life! | Cybersecurity Intern | Kansas City, MO | https://go.vansh.nyc/1TC
-46 | IDEMIA | Software Engineering Internship - Enrollment and Credentialing Services | Reston, VA | https://uscareers-idemia.icims.com/jobs/8647/software-engineering-internship---enrollment-and-credentialing-services/job
-43 | Johns Hopkins Applied Physics Laboratory | Distributed Tactical Awareness & Decision-Making Group Intern | Laurel, MD | https://careers.jhuapl.edu/jobs/61308?icims=1&lang=en-us
-43 | Gelber Group | Infrastructure Internship (Part-Time School Year / 2027 Graduation) | Chicago, IL | https://job-boards.greenhouse.io/gelbergroup/jobs/4734092006
-40 | Chick-fil-A | Digital Transformation and Technology Software Engineer Intern - Summer 2027 | Atlanta, GA | https://careers.chick-fil-a.com/jobs/20561?icims=1&lang=en-us
-40 | Ralliant | Software Engineer Intern | Beaverton, OR | https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11383
+86 | Pinterest | Software Engineer Intern, AI Enablement | San Francisco, CA, Seattle, WA | https://go.vansh.nyc/1U7
+80 | Pinterest | Software Engineer Intern | Remote (US) | https://www.pinterestcareers.com/jobs/?gh_jid=8443043
+76 | Microsoft | Software Engineer Intern - CoreAI | SF, Redmond, WA | https://apply.careers.microsoft.com/careers/job/1970393557114913
+66 | Lanteris Space | Quality Engineering Intern, AI Integration & Data Analytics | San Jose, CA, Palo Alto, CA | https://go.vansh.nyc/1Um
+66 | Intel | AI and GPU Research Undergraduate Intern | Santa Clara, CA +3 | https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Santa-Clara/AI-and-GPU-Research-Undergraduate-Intern_JR0289744
+62 | GRVTY | AI Scientist Intern | Cambridge, MA | https://go.vansh.nyc/1Ub
+62 | CNX | AI Intern | Canonsburg, PA | https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630
+60 | University of Phoenix | Application Engineer Intern | Remote (US) | https://uop.avature.net/careers/JobDetail/26100
+60 | Nebo | Full Stack Engineering Intern | Atlanta, GA | https://go.vansh.nyc/1Uf
+60 | Woven by Toyota | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | Palo Alto, CA | https://zapply.jobs/l/d/lever-woven-by-toyota-11749443-9b77-4ab9-8f88-3a60a73fcbcd
+59 | iCapital Network | Platform Infrastructure - Summer 2027 Intern | New York, New York | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002
+56 | Smartsheet | Software Engineering Intern - Subscriptions Team | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetur/jobs/8457811
+56 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO | https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000165849499
+56 | Smartsheet | Software Engineering Intern - Table Team | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8443526
+56 | Proofpoint | AI Engineer Intern | Sunnyvale, CA | https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099
+56 | KLA | AI and Machine Learning Engineering Intern, Multiple Teams | Milpitas, CA | https://go.vansh.nyc/1U0
+56 | Textron | Software Engineer 1 Intern | Hunt Valley, MD, Cockeysville, MD | https://go.vansh.nyc/1U1
+56 | Firefly Aerospace | Software Engineering Intern | Cedar Park, TX | https://go.vansh.nyc/1U8
+56 | Trace3 | Software Engineer Intern | Colorado Springs, CO | https://go.vansh.nyc/1Up
+56 | London Computer Systems | Software Developer Co-op/Intern | Cincinnati, OH | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=b156e713-5801-4c36-bb62-a62f3bc9844f&jobId=673465
+56 | CACI | Finance Operations - Automation and AI Intern - Summer 2027 | Reston, VA | https://caci.wd1.myworkdayjobs.com/en-US/external/job/Reston-VA-US/Finance-Operations--Automation-and-AI-Intern---Summer-2027_335566-1
+52 | OCLC | Security Engineer Intern | Dublin, OH | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992
+52 | Cooper Standard | AI & Digital Tools Intern - Fluids Product Development | Northville, MI | https://cooperstandard.wd1.myworkdayjobs.com/CooperStandard/job/Northville-Michigan/AI---Digital-Tools-Intern--Fluids-Product-Development_R018594
+52 | Zebra | 2027 Summer Internship (US) - Firmware / Software Engineer | Lincolnshire, Illinois | https://zapply.jobs/l/d/workday-zebra-zebra-careers-JR104265
+50 | Parspec | Application Engineer Intern | San Mateo, CA | https://jobs.ashbyhq.com/parspec/afbe4cdd-4b98-43c0-a636-c286ae8f2244/application?embed=true
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
+3902b78ceffacd | Pinterest | Software Engineer Intern, AI Enablement | https://go.vansh.nyc/1U7
+0a65bf720804aa | Pinterest | Software Engineer Intern | https://www.pinterestcareers.com/jobs/?gh_jid=8443043
+f330cba3ea04c6 | Microsoft | Software Engineer Intern - CoreAI | https://apply.careers.microsoft.com/careers/job/1970393557114913
+fde7b3c83fc79a | Lanteris Space | Quality Engineering Intern, AI Integration & Data Analytics | https://go.vansh.nyc/1Um
+cc4c2e87d1cec3 | Intel | AI and GPU Research Undergraduate Intern | https://intel.wd1.myworkdayjobs.com/en-US/external/job/US-California-Santa-Clara/AI-and-GPU-Research-Undergraduate-Intern_JR0289744
 5fa3ee6c5d647e | TikTok | Product Operations Project Intern - Search Model Data - 2027 Start - Project Intern - TikTok AI Data Service and Operations - 2027 Start | https://lifeattiktok.com/search/7715247750312544517
 7d63c3397cf1e7 | TikTok | Partnership Management Project Intern - AI Data Service and Operations - 2027 Start - Project Intern - TikTok AI Data Service and Operations | https://lifeattiktok.com/search/7715237359910291717
-73d8d212d8be77 | Tesla | Service Engineer Intern - Product Support Engineer - Service Engineering | https://www.tesla.com/careers/search/job/292179
+0e71c794032e43 | GRVTY | AI Scientist Intern | https://go.vansh.nyc/1Ub
+ff947ed7beea99 | CNX | AI Intern | https://jobs.dayforcehcm.com/en-US/cnx/cnxcandidateportal/jobs/1630
 05bfeeec6ee294 | Tesla | CAE Engineer Intern - Drive Systems | https://www.tesla.com/careers/search/job/291767
-6f78aa603131b3 | NVIDIA | Hardware Applications Engineering Intern - Physical AI - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Hardware-Applications-Engineering-Intern--Physical-AI---Summer-2027_JR2029120
+0999237ce648d4 | University of Phoenix | Application Engineer Intern | https://uop.avature.net/careers/JobDetail/26100
+851c7a349fe753 | Nebo | Full Stack Engineering Intern | https://go.vansh.nyc/1Uf
+0c04d6bad216b9 | Woven by Toyota | Machine Learning Engineer, Vehicle Pose Sensor Fusion (Internship) | https://zapply.jobs/l/d/lever-woven-by-toyota-11749443-9b77-4ab9-8f88-3a60a73fcbcd
+fa185acdddfb98 | iCapital Network | Platform Infrastructure - Summer 2027 Intern | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958678002
 c9b45747ace1b7 | NVIDIA | Accounting AI Solution Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2029155-1
-8965e2834289bc | NVIDIA | Finance AI Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Finance-AI-Engineering-Intern---Summer-2027_JR2029131
-39d4ae89bc5c04 | Robinhood | Software Engineer Intern - iOS | https://boards.greenhouse.io/robinhood/jobs/8417735
-87c705fbfe069b | Tesla | Software Engineer Intern - Robotaxi | https://www.tesla.com/careers/search/job/291830
-9e05d9cdc2cad7 | NVIDIA | Developer Technology Intern, AI | https://go.vansh.nyc/1Im
-eb70b94733eee8 | ByteDance | Software Engineer Intern, CIS | https://go.vansh.nyc/1Nj
-f45152c27fa51f | Microsoft | Software Engineer Intern, Fullstack Product (Web + Services) | https://go.vansh.nyc/1No
-8d59aa8c95751d | Robinhood | Software Engineering Intern, iOS | https://go.vansh.nyc/1Np
-895333667a045f | NVIDIA | Developer Relationship Management Intern - NVIDIA DRIVE Automotive - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relationship-Management-Intern--NVIDIA-DRIVE-Automotive---Summer-2027_JR2029332
-3ce447b17f4fac | NVIDIA | Business Operations Innovation Intern - Software and Services Operations - 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Business-Operations-Innovation-Intern--Software-and-Services-Operations---2027_JR2029794
