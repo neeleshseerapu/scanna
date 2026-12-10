@@ -1,48 +1,48 @@
-scan at 2026-12-08 23:44 UTC
-total 2161 (swe 1573, ml 588, web finds 0, added from candidates 0)
-posted in last 24h: 28
-sources: SimplifyJobs list 768/1360; ATS feed (zshah101) 254/915; Vansh & Ouckah list 910/2171; SpeedyApply SWE list 115/775; SpeedyApply AI list 82/821; Jobright SWE list 23/99; Zapply list 9/197
+scan at 2026-12-10 03:32 UTC
+total 2172 (swe 1573, ml 599, web finds 0, added from candidates 0)
+posted in last 24h: 22
+sources: SimplifyJobs list 775/1368; ATS feed (zshah101) 259/932; Vansh & Ouckah list 909/2194; SpeedyApply SWE list 115/771; SpeedyApply AI list 87/827; Jobright SWE list 18/100; Zapply list 9/197
 
 TOP NEW (last 72h) — score | company | title | location | url
-86 | LinkedIn | Information Security Engineering Intern, Detection and Response | Sunnyvale, CA | https://go.vansh.nyc/1Vf
-80 | Waymo | Machine Learning Engineer Intern | Mountain View, CA | https://go.vansh.nyc/1Vb
-76 | Pinterest | Software Engineer Intern, AI Enablement | San Francisco, CA, Seattle, WA | https://go.vansh.nyc/1U7
-70 | Pinterest | Software Engineer Intern | Remote (US) | https://www.pinterestcareers.com/jobs/?gh_jid=8443043
-70 | Lucid Motors | IT AI Engineering Intern | Newark, CA | https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007
-69 | Hitachi | Software Tooling Intern - AI & Developer Productivity | Santa Clara, CA | https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Santa-Clara-California-United-States/Software-Tooling-Intern--AI---Developer-Productivity_R0154502
-68 | AbbVie | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL | https://go.vansh.nyc/1Vc
-66 | Microsoft | Software Engineer Intern - CoreAI | SF, Redmond, WA | https://apply.careers.microsoft.com/careers/job/1970393557114913
-66 | ViaSat | Cybersecurity Software Engineer Intern | Carlsbad, CA | https://go.vansh.nyc/1UL
-66 | Samsung Semiconductor | Generative AI Software Engineer Intern | San Jose, CA | https://go.vansh.nyc/1UO
-66 | Keysight Technologies | AI and Business Analytics Intern | Santa Rosa, CA | https://go.vansh.nyc/1Ve
-62 | Marmon Holdings | AI Development Intern - Data Services | Chicago, IL | https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1
-62 | Northrop Grumman | AI and Data Analyst Intern | Falls Church, VA | https://go.vansh.nyc/1UI
-62 | Absci | AI Research Intern, Antibody Design | New York, NY | https://go.vansh.nyc/1Vn
-62 | Symbotic | Intern - Physical AI Engineering | USA Wilmington, MA | https://zapply.jobs/l/d/workday-symbotic-symbotic-R8202
-60 | Williams International | Full Stack Developer Intern | Pontiac, MI | https://recruiting.ultipro.com/WIL1006WI/JobBoard/b5d9d0d6-a149-4636-95d5-8dfede315cab/OpportunityDetail?opportunityId=85f3c1c1-2222-4aad-913e-782cf9c14ef5
-60 | AeroVironment | Data Analytics and Generative AI Intern | Simi Valley, CA | https://go.vansh.nyc/1UK
-60 | Twitch Interactive, Inc. | Software Engineering Intern | San Francisco, CA | https://zapply.jobs/l/d/amazon-3422b589-c094-4ab1-9f4d-e1ab6f2b5722
-59 | Proofpoint | AI Platform Engineer Intern - Enterprise AI Enablement | Sunnyvale, CA | https://proofpoint.wd5.myworkdayjobs.com/en-US/proofpointcareers/job/Sunnyvale-CA/AI-Platform-Engineer-Intern---Enterprise-AI-Enablement_R15092
-58 | Bosch | AI for Embedded System Intern | Pittsburgh, PA | https://jobs.smartrecruiters.com/BoschGroup/744000165828909-ai-for-embedded-system-intern?oga=true
-57 | Takeda | 2027 Summer Internship Program: Scientific Training Innovation & AI Intern | Cambridge, MA +1 | https://takeda.wd502.myworkdayjobs.com/en-US/external/job/USA---MA---Cambridge---Kendall-Square---500/XMLNAME-2027-Summer-Internship-Program--Scientific-Training-Innovation---AI-Intern_R0193456
-56 | Proofpoint | AI Engineer Intern | Sunnyvale, CA | https://proofpoint.wd5.myworkdayjobs.com/proofpointcareers/job/Sunnyvale-CA/AI-Engineer-Intern_R15099
-56 | Smartsheet | Software Engineering Intern - Vsactual | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8460760
-56 | Medpace | Software Development Co-op | Cincinnati, OH | https://careers.medpace.com/jobs/14082?icims=1&lang=en-us
-56 | OCLC | Software Engineer Intern | Dublin, OH | https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Intern_R0003996
+83 | Waymo | Infrastructure Software Engineer Intern, Simulation | Mountain View, CA | https://go.vansh.nyc/1W7
+80 | Waymo | Software Engineer Intern - Multiple Teams | Mountain View, CA | https://careers.withwaymo.com/jobs?gh_jid=8465430
+76 | LinkedIn | Information Security Engineering Intern (Detection & Response), Summer 2027 | Sunnyvale, CA, United States (Hybrid) | https://jobs.smartrecruiters.com/LinkedIn3/744000166069249
+76 | LinkedIn | Information Security Engineering Intern, Detection and Response | Sunnyvale, CA | https://go.vansh.nyc/1Vf
+76 | TikTok | Platform & Automation Project Intern - AI Data Service and Operations - 2027 Start - Project Intern - TikTok AI Data Service and Operations  | San Jose, CA | https://lifeattiktok.com/search/7716609901754370357
+74 | Tesla | Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering | Palo Alto, CA, Fremont, CA | https://www.tesla.com/careers/search/job/291577
+70 | Tesla | Product Support Engineer Intern - Service Engineering | Palo Alto, CA | https://www.tesla.com/careers/search/job/292388
+70 | Pinterest | Software Engineer Intern, AI Enablement | San Francisco, CA, Seattle, WA | https://go.vansh.nyc/1U7
+70 | Waymo | Machine Learning Engineer Intern | Mountain View, CA | https://go.vansh.nyc/1Vb
+66 | Mercury | Software Engineer Intern | SF, NYC | https://job-boards.greenhouse.io/mercury/jobs/6284031004
+66 | Forward Networks | AI Engineering Intern | Santa Clara, CA | https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003
+66 | Waymo | 2027 Summer Intern, BS/MS, Machine Learning Engineer | Mountain View, California | https://careers.withwaymo.com/jobs?gh_jid=8464008
+65 | Bosch | Scalable Firmware Update Systems Intern | Pittsburgh, PA | https://jobs.smartrecruiters.com/BoschGroup/744000166268159-scalable-firmware-update-systems-intern?oga=true
+64 | Pinterest | Software Engineer Intern | Remote (US) | https://www.pinterestcareers.com/jobs/?gh_jid=8443043
+64 | Lucid Motors | IT Salesforce Engineering Intern | Newark, CA | https://go.vansh.nyc/1Wo
+64 | Aerospace Corporation | 2027 Machine Learning Engineer Undergrad Intern | El Segundo, CA | https://zapply.jobs/l/d/workday-aero-external-R016667
+62 | iCapital Network | AI Intern | NYC | https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958792002
+62 | Motorola Solutions | Edge AI Engineer Intern | Plantation, FL | https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Edge-AI-Engineering-Intern--Summer-2027-_R71568
+62 | Redapt | Artificial Intelligence Intern - AI | Las Vegas, NV | https://job-boards.greenhouse.io/redapt/jobs/5507059008
+62 | Smartsheet | Software Engineer Intern - Agent Engineering | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8469895
+62 | Octaura | Security Engineering Intern | New York, NY | https://go.vansh.nyc/1VZ
+60 | Microsoft | Software Engineer Intern - CoreAI | SF, Redmond, WA | https://apply.careers.microsoft.com/careers/job/1970393557114913
+60 | Lucid Motors | IT AI Engineering Intern | Newark, CA | https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007
+60 | Forward Networks | Software Engineer Intern - Java - Apps Team | Santa Clara, CA | https://job-boards.greenhouse.io/forwardnetworks/jobs/8228746003
+60 | Forward Networks | Productivity Engineering Intern | Santa Clara, CA | https://job-boards.greenhouse.io/forwardnetworks/jobs/8228737003
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
+4845ac6b14c851 | Waymo | Infrastructure Software Engineer Intern, Simulation | https://go.vansh.nyc/1W7
+f117875837be1c | Waymo | Software Engineer Intern - Multiple Teams | https://careers.withwaymo.com/jobs?gh_jid=8465430
+9cff5fe1d8a2f5 | LinkedIn | Information Security Engineering Intern (Detection & Response), Summer 2027 | https://jobs.smartrecruiters.com/LinkedIn3/744000166069249
 4a99df7bb2442a | LinkedIn | Information Security Engineering Intern, Detection and Response | https://go.vansh.nyc/1Vf
-e81bbf16bc2156 | Waymo | Machine Learning Engineer Intern | https://go.vansh.nyc/1Vb
+1575c96ba7119c | TikTok | Platform & Automation Project Intern - AI Data Service and Operations - 2027 Start - Project Intern - TikTok AI Data Service and Operations  | https://lifeattiktok.com/search/7716609901754370357
+a6062cf4959520 | Tesla | Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering | https://www.tesla.com/careers/search/job/291577
+7abfebd88eddbd | Tesla | Product Support Engineer Intern - Service Engineering | https://www.tesla.com/careers/search/job/292388
 3902b78ceffacd | Pinterest | Software Engineer Intern, AI Enablement | https://go.vansh.nyc/1U7
+e81bbf16bc2156 | Waymo | Machine Learning Engineer Intern | https://go.vansh.nyc/1Vb
+e0c5a32bdf08c0 | Mercury | Software Engineer Intern | https://job-boards.greenhouse.io/mercury/jobs/6284031004
+26884548c1c3bd | Forward Networks | AI Engineering Intern | https://job-boards.greenhouse.io/forwardnetworks/jobs/8228732003
+e33211531191cf | Waymo | 2027 Summer Intern, BS/MS, Machine Learning Engineer | https://careers.withwaymo.com/jobs?gh_jid=8464008
+4e67f50ba79fa6 | Bosch | Scalable Firmware Update Systems Intern | https://jobs.smartrecruiters.com/BoschGroup/744000166268159-scalable-firmware-update-systems-intern?oga=true
 0a65bf720804aa | Pinterest | Software Engineer Intern | https://www.pinterestcareers.com/jobs/?gh_jid=8443043
-522e93cc3fd54a | Lucid Motors | IT AI Engineering Intern | https://lucidmotors.com/careers/search/5290776007?gh_jid=5290776007
-a2b8e6a1183731 | Hitachi | Software Tooling Intern - AI & Developer Productivity | https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Santa-Clara-California-United-States/Software-Tooling-Intern--AI---Developer-Productivity_R0154502
-9cc70c3153ed6b | AbbVie | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | https://go.vansh.nyc/1Vc
-f330cba3ea04c6 | Microsoft | Software Engineer Intern - CoreAI | https://apply.careers.microsoft.com/careers/job/1970393557114913
-2beb8fc8149090 | ViaSat | Cybersecurity Software Engineer Intern | https://go.vansh.nyc/1UL
-df2a36189b4936 | Samsung Semiconductor | Generative AI Software Engineer Intern | https://go.vansh.nyc/1UO
-8f17434073fd53 | Keysight Technologies | AI and Business Analytics Intern | https://go.vansh.nyc/1Ve
-5fa3ee6c5d647e | TikTok | Product Operations Project Intern - Search Model Data - 2027 Start - Project Intern - TikTok AI Data Service and Operations - 2027 Start | https://lifeattiktok.com/search/7715247750312544517
-7d63c3397cf1e7 | TikTok | Partnership Management Project Intern - AI Data Service and Operations - 2027 Start - Project Intern - TikTok AI Data Service and Operations | https://lifeattiktok.com/search/7715237359910291717
-fd93bf5760a05e | Marmon Holdings | AI Development Intern - Data Services | https://marmon.wd501.myworkdayjobs.com/Marmon_Careers/job/Chicago-IL/AI-Development-Intern--Data-Services-Intern_JR0000047460-1
-d2d32c3b1e10ca | Northrop Grumman | AI and Data Analyst Intern | https://go.vansh.nyc/1UI
+5c894a6d8d0e7c | Lucid Motors | IT Salesforce Engineering Intern | https://go.vansh.nyc/1Wo
