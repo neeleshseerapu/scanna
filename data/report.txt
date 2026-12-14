@@ -1,48 +1,41 @@
-scan at 2026-12-13 04:50 UTC
-total 2224 (swe 1608, ml 616, web finds 0, added from candidates 0)
-posted in last 24h: 1
-sources: SimplifyJobs list 784/1399; ATS feed (zshah101) 258/921; Vansh & Ouckah list 923/2250; SpeedyApply SWE list 117/753; SpeedyApply AI list 91/818; Jobright SWE list 41/100; Zapply list 10/198
+scan at 2026-12-14 03:57 UTC
+total 2214 (swe 1602, ml 612, web finds 0, added from candidates 0)
+posted in last 24h: 2
+sources: SimplifyJobs list 783/1398; ATS feed (zshah101) 258/920; Vansh & Ouckah list 928/2269; SpeedyApply SWE list 118/752; SpeedyApply AI list 89/815; Jobright SWE list 29/100; Zapply list 9/184
 
 TOP NEW (last 72h) — score | company | title | location | url
-70 | TikTok | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | https://lifeattiktok.com/search/7716921021072296245
-70 | Salesforce | DevOps Engineer Intern, Security & Government | San Francisco, CA, Bellevue, WA | https://go.vansh.nyc/1X0
-70 | NVIDIA | AI Operations Technical Program Management Intern - Summer 2027 | Santa Clara, CA | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058
-66 | Toyota Research Institute | Human-Centered AI Research Intern - Human Computer Interaction | Los Altos, CA | https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e
-64 | TikTok | Machine Learning Engineer Intern, Global Monetization Product and Technology | San Jose, CA | https://go.vansh.nyc/1XH
-60 | Motorola Solutions | Software Engineer Cybersecurity Services Intern | Salt Lake City, UT, Remote (US) | https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1
-59 | Terranova | Embedded Systems Intern - Summer 2027 | Berkeley, CA | https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f
-56 | Lockheed Martin | Classified Cyber Security Intern | Orlando, FL | https://go.vansh.nyc/1Xx
-55 | The Clearing House | Infrastructure Intern, Windows & Unix Security Vulnerability Management | Winston-Salem, NC | https://go.vansh.nyc/1Yl
-54 | Space Kinetic | Software Engineering Development Program Intern, Path to Hire | El Segundo, CA | https://go.vansh.nyc/1Yx
-53 | T-Mobile | Fintech Platforms Software Engineer Intern | Frisco, TX | https://tmobile.wd1.myworkdayjobs.com/External/job/Frisco-Texas/Summer-2027-FinTech-Platforms-Software-Engineer-Internship_REQ383594
-53 | Rescale | Software Engineer Intern, Agent Platform | Remote (US), United States | https://go.vansh.nyc/1Yq
-53 | T-Mobile | Summer 2027 Database Platform Engineering Site Reliability Engineering - SRE - Internship | Atlanta, GA | https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Atlanta-Georgia/Summer-2027-Database-Platform-Engineering-Site-Reliability-Engineering---SRE---Internship_REQ380923
-53 | Leidos | Business Systems AI Intern | 6314 Remote/Teleworker | https://zapply.jobs/l/d/workday-leidos-external-R-00199002
-52 | Smartsheet | Software Engineer Intern - AI Experience Team | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285
-50 | BNSF Railway | Tech Intern | Remote (US), Fort Worth, TX | https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors
-50 | Northrop Grumman | Software Engineer Intern | Chantilly, VA | https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Virginia-Chantilly/XMLNAME-2027--Software-Engineer-Intern---Chantilly-VA_R10263870
-50 | Northrop Grumman | Software Engineer Intern | Melbourne, FL | https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Florida-Melbourne/XMLNAME-2027-Intern-Software-Engineer_R10263952
-50 | T-Mobile | Software Engineer Intern | Overland Park, KS | https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-Software-Engineering-Internship_REQ384171
-50 | T-Mobile | Software Engineer Intern | Atlanta, GA | https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-Software-Engineering-Internship_REQ383437
-50 | Lockheed Martin | AI Intern, IT Health Digital Solutions | Fort Worth, TX, Orlando, FL | https://go.vansh.nyc/1WM
-50 | Space Kinetic | Software Engineer Intern, Firmware | El Segundo, CA | https://go.vansh.nyc/1Yz
-50 | T-Mobile | Summer 2027 Site Reliability Engineering Intern | Atlanta, GA | https://tmobile.wd1.myworkdayjobs.com/en-US/external/job/Atlanta-Georgia/Summer-2027-Site-Reliability-Engineering-Intern_REQ383621
-50 | ASML | Internship - AI Supply Planning Intern | San Diego, CA | https://asml.wd3.myworkdayjobs.com/en-US/asmlext1/job/San-Diego-CA-USA/Internship---AI-Supply-Planning-Intern_J-00358893
-50 | ING | Internship - Innovation - AI & Automation | Waco, TX +1 | https://ing.wd3.myworkdayjobs.com/en-US/icsgblcor/job/ACT-Amsterdam---Acanthus/Internship---Innovation---AI---Automation_REQ-10125741
+64 | TikTok | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | San Jose, CA | https://lifeattiktok.com/search/7716921021072296245
+60 | Toyota Research Institute | Human-Centered AI Research Intern - Human Computer Interaction | Los Altos, CA | https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e
+56 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern, Lcs | Troy, MI | https://go.vansh.nyc/1Zi
+56 | Siemens Digital Industries Software | Strategic Student Program Software Development Intern, Lcs | Livonia, MI | https://go.vansh.nyc/1Zj
+52 | United Imaging | AI Engineer Intern | Bellevue, WA | https://go.vansh.nyc/1Zg
+49 | The Clearing House | Infrastructure Intern, Windows & Unix Security Vulnerability Management | Winston-Salem, NC | https://go.vansh.nyc/1Yl
+49 | Terranova | Embedded Systems Intern - Summer 2027 | Berkeley, CA | https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f
+48 | Space Kinetic | Software Engineering Development Program Intern, Path to Hire | El Segundo, CA | https://go.vansh.nyc/1Yx
+46 | Smartsheet | Software Engineer Intern - AI Experience Team | Bellevue, WA | https://job-boards.greenhouse.io/smartsheetjobads/jobs/8477285
+46 | Crocs and HEYDUDE | Cybersecurity Intern | Broomfield, CO | https://go.vansh.nyc/1Za
+44 | BNSF Railway | Tech Intern | Remote (US), Fort Worth, TX | https://bnsf.jobs2web.com/job/REMOTE-bnsf-tech-Summer-Intern-2027-(Remote-US)-US-76131/1428273200/?ats=successfactors
+44 | Space Kinetic | Software Engineer Intern, Firmware | El Segundo, CA | https://go.vansh.nyc/1Yz
+43 | Allianz | Digital Platforms Intern | Richmond, VA | https://go.vansh.nyc/1Ya
+40 | Genius Sports | Engineering Intern | NYC | https://boards.greenhouse.io/geniussports/jobs/7988854003
+40 | APEX Analytix | Application Developer Intern | Greensboro, NC | https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a
+40 | The Clearing House | Technology DevOps Intern | New York, NY, Winston-Salem, NC | https://go.vansh.nyc/1Yj
+36 | VT Industries | Software QA Intern | Holstein, IA | https://go.vansh.nyc/1Yo
+31 | Allianz | Data Science Intern | Richmond, VA | https://internal-careers.allianz.com/job/Richmond-Data-Science-Intern-VA-23233/1460032433/?ats=successfactors
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
-d57285d150aa9f | TikTok | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | https://lifeattiktok.com/search/7716921021072296245
-fa9c57bd327447 | Salesforce | DevOps Engineer Intern, Security & Government | https://go.vansh.nyc/1X0
-a05c8a659ea202 | NVIDIA | AI Operations Technical Program Management Intern - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058
 1575c96ba7119c | TikTok | Platform & Automation Project Intern - AI Data Service and Operations - 2027 Start - Project Intern - TikTok AI Data Service and Operations  | https://lifeattiktok.com/search/7716609901754370357
-9752642c9c87d3 | Toyota Research Institute | Human-Centered AI Research Intern - Human Computer Interaction | https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e
-5b8cd50e492a19 | TikTok | Machine Learning Engineer Intern, Global Monetization Product and Technology | https://go.vansh.nyc/1XH
+d57285d150aa9f | TikTok | Machine Learning Engineer Project Intern - Global Monetization Product and Technology | https://lifeattiktok.com/search/7716921021072296245
 9cff5fe1d8a2f5 | LinkedIn | Information Security Engineering Intern (Detection & Response), Summer 2027 | https://jobs.smartrecruiters.com/LinkedIn3/744000166069249
 3902b78ceffacd | Pinterest | Software Engineer Intern, AI Enablement | https://go.vansh.nyc/1U7
 4a99df7bb2442a | LinkedIn | Information Security Engineering Intern, Detection and Response | https://go.vansh.nyc/1Vf
+fa9c57bd327447 | Salesforce | DevOps Engineer Intern, Security & Government | https://go.vansh.nyc/1X0
+a05c8a659ea202 | NVIDIA | AI Operations Technical Program Management Intern - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058
 a6062cf4959520 | Tesla | Software Engineer Intern - Engineering Automation Software Engineer - Vehicle Engineering | https://www.tesla.com/careers/search/job/291577
-51f1c70f07c5e4 | Motorola Solutions | Software Engineer Cybersecurity Services Intern | https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Missouri-US-Offsite/Software-Engineer-Cybersecurity-Services---2027-Summer-Internship_R70364-1
 4845ac6b14c851 | Waymo | Infrastructure Software Engineer Intern, Simulation | https://go.vansh.nyc/1W7
-189f8e2c130fc8 | Terranova | Embedded Systems Intern - Summer 2027 | https://jobs.ashbyhq.com/Terranova/8d28627e-0828-4acc-833d-cf53c4cce31f
+9752642c9c87d3 | Toyota Research Institute | Human-Centered AI Research Intern - Human Computer Interaction | https://jobs.lever.co/tri/84e8a9b2-9835-4e89-ab1a-f7915341237e
 0a65bf720804aa | Pinterest | Software Engineer Intern | https://www.pinterestcareers.com/jobs/?gh_jid=8443043
 7abfebd88eddbd | Tesla | Product Support Engineer Intern - Service Engineering | https://www.tesla.com/careers/search/job/292388
+f117875837be1c | Waymo | Software Engineer Intern - Multiple Teams | https://careers.withwaymo.com/jobs?gh_jid=8465430
+0ebf6f5abd1d55 | Adobe | Design Engineer Intern | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---Engineering-Designer_R173616
+e81bbf16bc2156 | Waymo | Machine Learning Engineer Intern | https://go.vansh.nyc/1Vb
