@@ -1,21 +1,23 @@
-scan at 2026-12-16 06:05 UTC
-total 2250 (swe 1614, ml 636, web finds 0, added from candidates 0)
-posted in last 24h: 30
-sources: SimplifyJobs list 802/1453; ATS feed (zshah101) 257/921; Vansh & Ouckah list 954/2355; SpeedyApply SWE list 111/742; SpeedyApply AI list 92/816; Jobright SWE list 20/100; Zapply list 14/177
+scan at 2026-12-16 21:21 UTC
+total 2257 (swe 1613, ml 644, web finds 0, added from candidates 0)
+posted in last 24h: 35
+sources: SimplifyJobs list 802/1468; ATS feed (zshah101) 256/912; Vansh & Ouckah list 962/2371; SpeedyApply SWE list 109/730; SpeedyApply AI list 92/820; Jobright SWE list 20/100; Zapply list 16/178
 
 TOP NEW (last 72h) — score | company | title | location | url
-83 | Tesla | Software Engineer Intern - SI Infrastructure | Palo Alto, CA | https://www.tesla.com/careers/search/job/293013
+80 | TikTok | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA | https://lifeattiktok.com/search/7670281449669790005
 76 | NVIDIA | Developer Relations Intern - Physical AI - Summer 2027 | Santa Clara, CA | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603
-75 | Northrop Grumman | 2027 Cyber Systems Engineer Intern - Roy UT | Roy, Utah | https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249471
+73 | Tesla | Software Engineer Intern - SI Infrastructure | Palo Alto, CA | https://www.tesla.com/careers/search/job/293013
+72 | T-Mobile | AI Engineering Intern | Overland Park, KS | https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419
 70 | Collaborative Robotics | Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics | Santa Clara, CA | https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true
 70 | CoBot | SWE Intern, Agentic Robotics - Rising Senior Undergraduate | Santa Clara, CA | https://go.vansh.nyc/226
-68 | AbbVie | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | North Chicago, IL | https://jobs.smartrecruiters.com/AbbVie/3743990017463056
 67 | Anyware Robotics | Robotics Infrastructure Software Intern | Fremont, CA | https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-7a84efa3-0f7e-4bb0-abcd-b6cc5d8458eb
 66 | Tesla | Content Integration Engineer Intern - Vehicle Firmware | Palo Alto, CA | https://www.tesla.com/careers/search/job/292993
 66 | Salesforce | AI Builder Intern | NYC | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1
+66 | CareSource | AI Healthcare Operations Intern | Remote (US) | https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126
 66 | CoBot | AI Research Engineer Intern | Santa Clara, CA | https://go.vansh.nyc/229
 66 | Maya Hotels | AI & Automation Intern | Charlotte, NC | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fd4ce269-65ec-4166-b8a6-1a84cd9a5db4&jobId=574355
 66 | LLNL | National Security Engineering Division (NSED) Undergraduate Intern - Summer 2027 | Livermore, CA | https://zapply.jobs/l/d/sr-llnl-3743990017471946
+65 | Northrop Grumman | 2027 Cyber Systems Engineer Intern - Roy UT | Roy, Utah | https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249471
 64 | Skydio | Wireless Software Engineer Intern | San Mateo, CA | https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true
 64 | Snap | Software Engineer Intern - Summer 2027 | LA, NYC | https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI
 64 | Snap | Machine Learning Engineer Intern | LA, Bellevue, WA | https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI
@@ -23,26 +25,24 @@ TOP NEW (last 72h) — score | company | title | location | url
 64 | CoBot | SWE Intern, Autonomy - Rising Senior | Santa Clara, CA | https://go.vansh.nyc/227
 64 | CoBot | SWE Intern, Autonomy | Santa Clara, CA | https://go.vansh.nyc/228
 64 | Lucid Motors | IT Applications Engineering Intern | Newark, CA | https://go.vansh.nyc/22a
-63 | Woven by Toyota | Machine Learning Platform Engineer Intern | Palo Alto, CA | https://go.vansh.nyc/21t
+64 | Collaborative Robotics | SWE Intern - Autonomy - Rising Senior | Santa Clara, CA | https://jobs.ashbyhq.com/cobot/bd756ea5-7cd6-4c43-b9ea-2fc3bce3cca0
 63 | CoBot | SWE Intern, Platform | Santa Clara, CA | https://go.vansh.nyc/21H
 63 | Collaborative Robotics | SWE Intern - Platform | Santa Clara, CA | https://jobs.ashbyhq.com/cobot/e51cd317-2fa5-4f58-8bd7-e3cd1e6d1f8a
 62 | Shield AI | Software Engineer Co-op - Hardware Test | Seattle, WA | https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333/application?embed=true
-62 | Ralliant | AI Product Quality & Innovation Intern | Beaverton, OR | https://ibwujb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/11333
-62 | Empire State Realty Trust | AI Intern | NYC | https://jobs.lever.co/esrtreit/86ac6ccc-33d8-4130-8cf2-969a9a78c18d/apply
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
-13c2d48c556f1a | Tesla | Software Engineer Intern - SI Infrastructure | https://www.tesla.com/careers/search/job/293013
+b55fb02ef6480d | TikTok | Software Engineer Intern - Video-on-Demand Algorithm | https://lifeattiktok.com/search/7670281449669790005
 2156f369b7467f | NVIDIA | Developer Relations Intern - Physical AI - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Intern--Physical-AI---Summer-2027_JR2031603
-b38f576ba2e788 | Northrop Grumman | 2027 Cyber Systems Engineer Intern - Roy UT | https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249471
+13c2d48c556f1a | Tesla | Software Engineer Intern - SI Infrastructure | https://www.tesla.com/careers/search/job/293013
+c7c708e75c3efe | T-Mobile | AI Engineering Intern | https://tmobile.wd1.myworkdayjobs.com/External/job/Overland-Park-Kansas/Summer-2027-AI-Engineering-Intern_REQ385419
 ddc2349146387d | Collaborative Robotics | Software Engineer Intern - Rising Senior Undergraduate - Agentic Robotics | https://jobs.ashbyhq.com/cobot/413b33ca-8093-484e-9fc7-a434ed1e2686/application?embed=true
 3de2cf2441e633 | CoBot | SWE Intern, Agentic Robotics - Rising Senior Undergraduate | https://go.vansh.nyc/226
-4d0189df84c043 | AbbVie | Global Patient Safety Advanced Capabilities & AI Acceleration Intern | https://jobs.smartrecruiters.com/AbbVie/3743990017463056
 c65b77248f79b5 | Anyware Robotics | Robotics Infrastructure Software Intern | https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-7a84efa3-0f7e-4bb0-abcd-b6cc5d8458eb
 2167d81257c118 | Tesla | Content Integration Engineer Intern - Vehicle Firmware | https://www.tesla.com/careers/search/job/292993
 48a5055b37f5ee | Salesforce | AI Builder Intern | https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/New-York---New-York/Summer-2027-Intern---AI-Builder_JR372300-1
+a7bab2afcd6567 | CareSource | AI Healthcare Operations Intern | https://caresource.wd1.myworkdayjobs.com/caresource/job/Remote/XMLNAME-2027-Summer-Internship-Program---AI-Healthcare-Operations_R14126
 4997cfd14aaf24 | CoBot | AI Research Engineer Intern | https://go.vansh.nyc/229
 da1093049d7062 | Maya Hotels | AI & Automation Intern | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=fd4ce269-65ec-4166-b8a6-1a84cd9a5db4&jobId=574355
 1c21d743e7de5f | LLNL | National Security Engineering Division (NSED) Undergraduate Intern - Summer 2027 | https://zapply.jobs/l/d/sr-llnl-3743990017471946
+b38f576ba2e788 | Northrop Grumman | 2027 Cyber Systems Engineer Intern - Roy UT | https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249471
 5b493b6aee654e | Skydio | Wireless Software Engineer Intern | https://jobs.ashbyhq.com/skydio/2282be30-b1b5-41d5-b0b3-d72215338639/application?embed=true
-59fb515b77c243 | Snap | Software Engineer Intern - Summer 2027 | https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Software-Engineer-Intern--Summer-2027_H127SWEI
-858faa6b81994b | Snap | Machine Learning Engineer Intern | https://snapchat.wd1.myworkdayjobs.com/sourced/job/Los-Angeles-California/Machine-Learning-Engineer-Intern--Summer-2027_H127SWEMLEI
