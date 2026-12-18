@@ -1,48 +1,48 @@
-scan at 2026-12-18 01:42 UTC
-total 2279 (swe 1627, ml 652, web finds 0, added from candidates 0)
-posted in last 24h: 24
-sources: SimplifyJobs list 822/1518; ATS feed (zshah101) 256/914; Vansh & Ouckah list 966/2390; SpeedyApply SWE list 112/708; SpeedyApply AI list 88/824; Jobright SWE list 24/100; Zapply list 11/181
+scan at 2026-12-18 17:51 UTC
+total 2281 (swe 1629, ml 652, web finds 0, added from candidates 0)
+posted in last 24h: 47
+sources: SimplifyJobs list 829/1522; ATS feed (zshah101) 259/935; Vansh & Ouckah list 977/2422; SpeedyApply SWE list 101/692; SpeedyApply AI list 85/821; Jobright SWE list 18/99; Zapply list 12/179
 
 TOP NEW (last 72h) — score | company | title | location | url
-82 | Tesla | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA | https://www.tesla.com/careers/search/job/293242
-82 | Apple | AI/ML Resident - Human Centered Machine Learning | Pittsburgh, PA | https://jobs.apple.com/en-us/details/200700397
-80 | Tesla | Software Engineer Intern - Service Engineering Toolbox Team | Palo Alto, CA | https://www.tesla.com/careers/search/job/293239
-76 | NVIDIA | Surrogate Modeling Intern - AI Thermals - Fluids and Materials - Summer 2027 | Remote (US) | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Surrogate-Modeling-Intern--AI-Thermals--Fluids-and-Materials---Summer-2027_JR2031670
-76 | NVIDIA | AI Factory Digital Twin Intern - Summer 2027 | Remote (US) | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587
+80 | Tesla | Mobile Applications Intern - Automated Diagnostics | Palo Alto, CA | https://www.tesla.com/careers/search/job/292512
+79 | Tesla | Software Engineer Intern - Module Infrastructure, Terafab | Austin, TX | https://www.tesla.com/careers/search/job/293401
+78 | Tesla | Software Engineer Intern - Cell Data Engineering | Palo Alto, CA | https://www.tesla.com/careers/search/job/293227
 73 | Figure | Developer Productivity Intern [Summer 2027] | San Jose, CA | https://job-boards.greenhouse.io/figureai/jobs/4736955006
 73 | Figure AI | Developer Productivity Intern | San Jose, CA | https://go.vansh.nyc/235
-72 | Lockheed Martin | Software Engineer - Cyber - Intern | Hanover, MD | https://lockheedmartin.eightfold.ai/careers/job/996478571656
+72 | Tesla | Machine Learning Software Engineer Intern - Information Security | Bellevue, WA | https://www.tesla.com/careers/search/job/293242
+72 | Apple | AI/ML Resident - Human Centered Machine Learning | Pittsburgh, PA | https://jobs.apple.com/en-us/details/200700397
+72 | Shield AI | Summer 2027 - Flight Test Engineering Intern - 001 | Dallas, TX | https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f
 70 | TikTok | Software Engineer Intern - Video-on-Demand Algorithm | San Jose, CA | https://lifeattiktok.com/search/7670281449669790005
+70 | Tesla | Software Engineer Intern - Service Engineering Toolbox Team | Palo Alto, CA | https://www.tesla.com/careers/search/job/293239
+70 | Corsair | AI & Automation Intern | Milpitas, CA | https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068
+70 | NVIDIA | AI Factory Digital Twin Intern - Summer 2027 | Remote (US) | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587
+70 | NVIDIA | Surrogate Modeling Intern - AI Thermals - Fluids and Materials - Summer 2027 | Remote (US) | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Surrogate-Modeling-Intern--AI-Thermals--Fluids-and-Materials---Summer-2027_JR2031670
 67 | Tesla | Software Engineer Intern - SI Infrastructure | Palo Alto, CA | https://www.tesla.com/careers/search/job/293013
+67 | Corsair | Software Engineer Intern: Web Platform | Milpitas, CA | https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067
+67 | Corsair | Software Engineering Intern, Web Platform | Milpitas, CA | https://go.vansh.nyc/24u
 66 | Anduril | Software Engineer Intern - Connected Warfare | Washington, DC | https://boards.greenhouse.io/andurilindustries/jobs/5275839007
+66 | Corsair | AI Innovation Intern | Milpitas, CA | https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9043
+66 | Boston Dynamics | Software Intern - Multiple Teams | Waltham, MA | https://bostondynamics.wd1.myworkdayjobs.com/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Atlas-Team_R3546-1
 66 | Figure | Embedded Software Engineering Intern [Summer 2027] | San Jose, CA | https://job-boards.greenhouse.io/figureai/jobs/4736969006
 66 | Figure AI | Embedded Software Engineering Intern | San Jose, CA | https://go.vansh.nyc/23e
-63 | Genentech | 2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence) | South San Francisco | https://zapply.jobs/l/d/workday-roche-rog-a2o-gene-202612-132329
-62 | The New York Times | Cybersecurity Intern | New York, NY | https://go.vansh.nyc/23y
-62 | Prophet | Software Engineer Intern, AI Foundry & Digital Growth | New York, NY | https://go.vansh.nyc/244
-62 | Extant Aerospace | Cybersecurity Intern | Melbourne, FL | https://go.vansh.nyc/248
-62 | ING | Internship: AI adoption consultant | Waco, TX +1 | https://ing.wd3.myworkdayjobs.com/en-US/icsgblcor/job/ACT-Amsterdam---Acanthus/Internship--AI-adoption-consultant_REQ-10126369
-60 | Intuitive Surgical | Software Engineer Intern | Sunnyvale, CA | https://jobs.smartrecruiters.com/Intuitive/744000167742699
-60 | Planet | Intern, Geometric Software Engineer | San Francisco, CA | https://job-boards.greenhouse.io/planetlabs/jobs/8458485
-60 | Clario | Software Engineer Intern | Menlo Park, CA | https://go.vansh.nyc/23x
-60 | Monolithic Power Systems, Inc. | iOS / iPadOS Engineering Intern | San Jose, CA | https://go.vansh.nyc/23N
-59 | Motorola Solutions | Android Platform Software Engineer Intern | Schaumburg, IL, Plantation, FL | https://motorolasolutions.wd5.myworkdayjobs.com/Careers/job/Plantation-FL/Android-Platform-Software-Engineering-Intern---Summer-2027_R68365
-59 | Dominion Energy | Data Platform Engineer Intern | Richmond, VA | https://go.vansh.nyc/245
-59 | Northrop Grumman | 2027 Cyber Systems Engineer Intern - Roy UT | Roy, Utah | https://zapply.jobs/l/d/workday-ngc-northrop-grumman-external-site-R10249471
+66 | Northrop Grumman | Software Digital Engineering Intern | Buffalo, NY | https://go.vansh.nyc/24F
+64 | Corsair | Junior Front-End Developer Intern | Milpitas, CA | https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9042
+64 | Corsair | Jr. Front-End Developer Intern | Milpitas, CA | https://go.vansh.nyc/24p
+64 | Corsair | Test Automation Engineer Intern | Milpitas, CA | https://go.vansh.nyc/24w
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
-7bd0be0bee2a92 | Tesla | Machine Learning Software Engineer Intern - Information Security | https://www.tesla.com/careers/search/job/293242
-7091ea44f99c39 | Apple | AI/ML Resident - Human Centered Machine Learning | https://jobs.apple.com/en-us/details/200700397
-82244270cf6f93 | Tesla | Software Engineer Intern - Service Engineering Toolbox Team | https://www.tesla.com/careers/search/job/293239
-dc8b750fc297ad | NVIDIA | Surrogate Modeling Intern - AI Thermals - Fluids and Materials - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Surrogate-Modeling-Intern--AI-Thermals--Fluids-and-Materials---Summer-2027_JR2031670
-773f26fdf10c67 | NVIDIA | AI Factory Digital Twin Intern - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587
+8851a95035e956 | Tesla | Mobile Applications Intern - Automated Diagnostics | https://www.tesla.com/careers/search/job/292512
+f4865e5e14fc8a | Tesla | Software Engineer Intern - Module Infrastructure, Terafab | https://www.tesla.com/careers/search/job/293401
+fb43047ccd2f16 | Tesla | Software Engineer Intern - Cell Data Engineering | https://www.tesla.com/careers/search/job/293227
 c8a6cf1f36a34b | Figure | Developer Productivity Intern [Summer 2027] | https://job-boards.greenhouse.io/figureai/jobs/4736955006
 748158db39b7bf | Figure AI | Developer Productivity Intern | https://go.vansh.nyc/235
-08befaf6538e8f | Lockheed Martin | Software Engineer - Cyber - Intern | https://lockheedmartin.eightfold.ai/careers/job/996478571656
+7bd0be0bee2a92 | Tesla | Machine Learning Software Engineer Intern - Information Security | https://www.tesla.com/careers/search/job/293242
+7091ea44f99c39 | Apple | AI/ML Resident - Human Centered Machine Learning | https://jobs.apple.com/en-us/details/200700397
+a377d93ddd6660 | Shield AI | Summer 2027 - Flight Test Engineering Intern - 001 | https://jobs.ashbyhq.com/shield/7fba650d-8b90-4a60-a4f1-13e09126d12f
 b55fb02ef6480d | TikTok | Software Engineer Intern - Video-on-Demand Algorithm | https://lifeattiktok.com/search/7670281449669790005
+82244270cf6f93 | Tesla | Software Engineer Intern - Service Engineering Toolbox Team | https://www.tesla.com/careers/search/job/293239
+0899338cff79a7 | Corsair | AI & Automation Intern | https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9068
+773f26fdf10c67 | NVIDIA | AI Factory Digital Twin Intern - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587
+dc8b750fc297ad | NVIDIA | Surrogate Modeling Intern - AI Thermals - Fluids and Materials - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Surrogate-Modeling-Intern--AI-Thermals--Fluids-and-Materials---Summer-2027_JR2031670
 13c2d48c556f1a | Tesla | Software Engineer Intern - SI Infrastructure | https://www.tesla.com/careers/search/job/293013
-5439b9ec10837b | Anduril | Software Engineer Intern - Connected Warfare | https://boards.greenhouse.io/andurilindustries/jobs/5275839007
-1494af5c76f3a6 | Figure | Embedded Software Engineering Intern [Summer 2027] | https://job-boards.greenhouse.io/figureai/jobs/4736969006
-6f4e52e08ec3ab | Figure AI | Embedded Software Engineering Intern | https://go.vansh.nyc/23e
-04062a6d4d06e7 | NVIDIA | Developer Relations Intern, Physical AI | https://go.vansh.nyc/23v
-a05c8a659ea202 | NVIDIA | AI Operations Technical Program Management Intern - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Operations-Technical-Program-Management-Intern---Summer-2027_JR2031058
+e11330b19d1da2 | Corsair | Software Engineer Intern: Web Platform | https://edix.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/9067
