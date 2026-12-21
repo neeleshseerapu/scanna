@@ -1,48 +1,48 @@
-scan at 2026-12-20 17:28 UTC
-total 2312 (swe 1657, ml 655, web finds 0, added from candidates 0)
-posted in last 24h: 0
-sources: SimplifyJobs list 841/1554; ATS feed (zshah101) 259/930; Vansh & Ouckah list 998/2477; SpeedyApply SWE list 99/688; SpeedyApply AI list 82/816; Jobright SWE list 23/97; Zapply list 10/188
+scan at 2026-12-21 01:30 UTC
+total 2322 (swe 1666, ml 656, web finds 0, added from candidates 0)
+posted in last 24h: 7
+sources: SimplifyJobs list 843/1555; ATS feed (zshah101) 258/927; Vansh & Ouckah list 1004/2486; SpeedyApply SWE list 99/688; SpeedyApply AI list 83/816; Jobright SWE list 25/97; Zapply list 10/186
 
 TOP NEW (last 72h) — score | company | title | location | url
-74 | Tesla | Software Engineer Intern - Robotaxi Experience | Palo Alto, CA | https://www.tesla.com/careers/search/job/293427
-73 | Tesla | Software Engineer Intern - Linux Update Systems | Palo Alto, CA | https://www.tesla.com/careers/search/job/293388
-70 | Tesla | Software Engineer Intern - Vehicle UI Development | Palo Alto, CA | https://www.tesla.com/careers/search/job/283995
-70 | Tesla | Computer Vision Engineer Intern - Cell Qualification | Palo Alto, CA | https://www.tesla.com/careers/search/job/293236
-70 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Sunnyvale, CA | https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program
-70 | Amazon | Junior Software Development Engineer Intern | San Luis Obispo, CA | https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program
-70 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Santa Cruz, CA | https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program
-70 | Amazon | Junior Software Development Engineer Intern | San Diego, CA | https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program
+68 | Tesla | Software Engineer Intern - Robotaxi Experience | Palo Alto, CA | https://www.tesla.com/careers/search/job/293427
 68 | Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | https://www.tesla.com/careers/search/job/293527
-66 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Seattle, WA, Bellevue, WA | https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program
-66 | Amazon | Junior Software Development Engineer Intern | Tempe, AZ | https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program
-66 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Austin, TX | https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program
-66 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | NYC | https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program
-66 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Arlington County, Arlington, VA, Herndon, VA | https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program
-66 | Amazon | Junior Software Development Engineer Intern - Junior Developer Program | Detroit, MI | https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program
-66 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Portland, OR | https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program
+67 | Tesla | Software Engineer Intern - Linux Update Systems | Palo Alto, CA | https://www.tesla.com/careers/search/job/293388
+65 | Siemens Digital Industries Software | Strategic Student Program Infrastructure Security Software Engineering Intern | Huntsville, AL | https://go.vansh.nyc/26y
 64 | Tesla | Mobile Applications Intern - Automated Diagnostics | Palo Alto, CA | https://www.tesla.com/careers/search/job/292512
+64 | Tesla | Software Engineer Intern - Vehicle UI Development | Palo Alto, CA | https://www.tesla.com/careers/search/job/283995
+64 | Tesla | Computer Vision Engineer Intern - Cell Qualification | Palo Alto, CA | https://www.tesla.com/careers/search/job/293236
+64 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Sunnyvale, CA | https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program
+64 | Amazon | Junior Software Development Engineer Intern | San Luis Obispo, CA | https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program
+64 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Santa Cruz, CA | https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program
+64 | Amazon | Junior Software Development Engineer Intern | San Diego, CA | https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program
+64 | Siemens Digital Industries Software | Strategic Student Program Software Engineering Intern | Costa Mesa, CA | https://go.vansh.nyc/26w
 63 | Tesla | Software Engineer Intern - Module Infrastructure, Terafab | Austin, TX | https://www.tesla.com/careers/search/job/293401
 62 | Tesla | Software Engineer Intern - Cell Data Engineering | Palo Alto, CA | https://www.tesla.com/careers/search/job/293227
-62 | Disney | AI Software Engineering Intern | Orlando, FL | https://go.vansh.nyc/24Y
-60 | Rubrik | Software Engineer Intern - Summer 2027 | Palo Alto, CA | https://www.rubrik.com/company/careers/departments/job.8187334?gh_jid=8187334
-60 | Sephora | Applied AI & Automation Intern | San Francisco, CA | https://go.vansh.nyc/250
-60 | Virtu Financial | Site Reliability Engineer Intern | New York, NY | https://go.vansh.nyc/25r
-56 | Lockheed Martin | Software Engineer Intern, Cyber | Hanover, MD | https://go.vansh.nyc/25k
+62 | Siemens Digital Industries Software | Strategic Student Program AI Software Development Intern | Mason, OH | https://go.vansh.nyc/26x
+60 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Seattle, WA, Bellevue, WA | https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program
+60 | Amazon | Junior Software Development Engineer Intern | Tempe, AZ | https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program
+60 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Austin, TX | https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program
+60 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | NYC | https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program
+60 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Arlington County, Arlington, VA, Herndon, VA | https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program
+60 | Amazon | Junior Software Development Engineer Intern - Junior Developer Program | Detroit, MI | https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program
+60 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Portland, OR | https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program
+56 | AbbVie | Business Technology Solutions Intern - Data & Software Engineering, Undergraduate | North Chicago, IL | https://jobs.smartrecruiters.com/AbbVie/3743990017553036
+56 | Disney | AI Software Engineering Intern | Orlando, FL | https://go.vansh.nyc/24Y
 56 | Disney | Site Reliability Engineering Intern | Orlando, FL | https://go.vansh.nyc/25T
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
 5a9d5d5c9e4d23 | Tesla | Software Engineer Intern - Robotaxi Experience | https://www.tesla.com/careers/search/job/293427
+ba0cbc3b6c1bb5 | Tesla | Data Engineer Intern - Fleet Data, Self-Driving | https://www.tesla.com/careers/search/job/293527
 27de943040b446 | Tesla | Software Engineer Intern - Linux Update Systems | https://www.tesla.com/careers/search/job/293388
+d6a99a51c966d9 | NVIDIA | Research and Engineering Intern, Agentic Systems Intelligence – Summer 2027 | https://jobright.ai/jobs/info/6b07639708b131a5c657a0ef
+8a83d3cfa10fb2 | Siemens Digital Industries Software | Strategic Student Program Infrastructure Security Software Engineering Intern | https://go.vansh.nyc/26y
+8851a95035e956 | Tesla | Mobile Applications Intern - Automated Diagnostics | https://www.tesla.com/careers/search/job/292512
 dce152494d3c1e | Tesla | Software Engineer Intern - Vehicle UI Development | https://www.tesla.com/careers/search/job/283995
 eb7010abd093c9 | Tesla | Computer Vision Engineer Intern - Cell Qualification | https://www.tesla.com/careers/search/job/293236
 e56a57df37c29d | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program
 961e5b7a645eba | Amazon | Junior Software Development Engineer Intern | https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program
 54f673d290618e | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program
 def6718815598b | Amazon | Junior Software Development Engineer Intern | https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program
-ba0cbc3b6c1bb5 | Tesla | Data Engineer Intern - Fleet Data, Self-Driving | https://www.tesla.com/careers/search/job/293527
-2a85b5ae0a37a7 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program
-466338b71977b1 | Amazon | Junior Software Development Engineer Intern | https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program
-d01e3fb206eafc | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program
-519920dbb0e12e | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program
-55db0f8801c3b9 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program
-4a5e514eab6926 | Amazon | Junior Software Development Engineer Intern - Junior Developer Program | https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program
+cb19f9f7fa6bd7 | Siemens Digital Industries Software | Strategic Student Program Software Engineering Intern | https://go.vansh.nyc/26w
+f4865e5e14fc8a | Tesla | Software Engineer Intern - Module Infrastructure, Terafab | https://www.tesla.com/careers/search/job/293401
+04062a6d4d06e7 | NVIDIA | Developer Relations Intern, Physical AI | https://go.vansh.nyc/23v
