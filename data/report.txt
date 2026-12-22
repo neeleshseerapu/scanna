@@ -1,48 +1,48 @@
-scan at 2026-12-21 21:15 UTC
-total 2309 (swe 1655, ml 654, web finds 0, added from candidates 0)
-posted in last 24h: 18
-sources: SimplifyJobs list 832/1546; ATS feed (zshah101) 254/918; Vansh & Ouckah list 1007/2479; SpeedyApply SWE list 96/685; SpeedyApply AI list 84/814; Jobright SWE list 24/100; Zapply list 12/194
+scan at 2026-12-22 03:29 UTC
+total 2320 (swe 1658, ml 662, web finds 0, added from candidates 0)
+posted in last 24h: 23
+sources: SimplifyJobs list 838/1557; ATS feed (zshah101) 255/917; Vansh & Ouckah list 1012/2494; SpeedyApply SWE list 95/685; SpeedyApply AI list 84/814; Jobright SWE list 24/100; Zapply list 12/194
 
 TOP NEW (last 72h) — score | company | title | location | url
-68 | Tesla | Software Engineer Intern - Robotaxi Experience | Palo Alto, CA | https://www.tesla.com/careers/search/job/293427
-67 | Tesla | Software Engineer Intern - Linux Update Systems | Palo Alto, CA | https://www.tesla.com/careers/search/job/293388
-66 | Callaway Golf | Artificial Intelligence Intern | Carlsbad, CA | https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029
-66 | Cisco | Site Reliability Engineer I (Intern) - United States | Research Triangle Park, North... | https://careers.cisco.com/global/en/job/CISCISGLOBAL2029867EXTERNALENGLOBAL/Site-Reliability-Engineer-I-Intern-United-States
-65 | Siemens Digital Industries Software | Strategic Student Program Infrastructure Security Software Engineering Intern | Huntsville, AL | https://go.vansh.nyc/26y
-64 | Tesla | Software Engineer Intern - Vehicle UI Development | Palo Alto, CA | https://www.tesla.com/careers/search/job/283995
-64 | Tesla | Computer Vision Engineer Intern - Cell Qualification | Palo Alto, CA | https://www.tesla.com/careers/search/job/293236
-64 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Sunnyvale, CA | https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program
-64 | Amazon | Junior Software Development Engineer Intern | San Luis Obispo, CA | https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program
-64 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Santa Cruz, CA | https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program
-64 | Amazon | Junior Software Development Engineer Intern | San Diego, CA | https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program
-64 | Siemens Digital Industries Software | Strategic Student Program Software Engineering Intern | Costa Mesa, CA | https://go.vansh.nyc/26w
+80 | Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | https://www.tesla.com/careers/search/job/293543
+76 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA, United States | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589
+76 | Bosch | Foundation Models Intern, AI/ML | Sunnyvale, CA | https://go.vansh.nyc/27h
+66 | Riddell | AI and Automation Intern | Irving, TX | https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081
 64 | Centerfield | Software Engineer Intern | Los Angeles, CA | https://go.vansh.nyc/26L
 62 | Tesla | Data Engineer Intern - Fleet Data, Self-Driving | Palo Alto, CA | https://www.tesla.com/careers/search/job/293527
-62 | State Street | Software Engineer/AI Engineering Technology Intern | Boston, MA, Quincy, MA | https://statestreet.wd1.myworkdayjobs.com/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460
-62 | Siemens Digital Industries Software | Strategic Student Program AI Software Development Intern | Mason, OH | https://go.vansh.nyc/26x
+62 | Rolls-Royce Motorcars | Software Engineer Co-op - Data/AI | Greenville, SC | https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors
 62 | Acima | Cybersecurity Intern | Plano, TX | https://go.vansh.nyc/26J
-60 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Seattle, WA, Bellevue, WA | https://amazon.jobs/en/jobs/10629546/jr-software-development-engineer-seattle-bellevue-wa-jr-developer-program
-60 | Amazon | Junior Software Development Engineer Intern | Tempe, AZ | https://amazon.jobs/en/jobs/10628392/jr-software-development-engineer-tempe-az-jr-developer-program
-60 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Austin, TX | https://amazon.jobs/en/jobs/10628277/jr-software-development-engineer-austin-tx-jr-developer-program
-60 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | NYC | https://amazon.jobs/en/jobs/10628296/jr-software-development-engineer-new-york-ny-jr-developer-program
-60 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Arlington County, Arlington, VA, Herndon, VA | https://amazon.jobs/en/jobs/10629606/jr-software-development-engineer-arlington-herndon-va-jr-developer-program
-60 | Amazon | Junior Software Development Engineer Intern - Junior Developer Program | Detroit, MI | https://amazon.jobs/en/jobs/10633686/jr-software-development-engineer-detroit-mi-jr-developer-program
-60 | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | Portland, OR | https://amazon.jobs/en/jobs/10633691/jr-software-development-engineer-portland-or-jr-developer-program
+60 | Element Biosciences | Software Development Intern | San Diego, CA | https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004
+60 | Seagate Technology | Software Engineer Intern - Edge Engineering, Client Software | Bloomington, MN, Fremont, CA | https://seagatecareers.com/job/Fremont-Software-Engineering-Summer-2027-Intern-Edge-Engineering-Client-Software-CA-94536/1457786400/?ats=successfactors
+60 | Echo Neurotechnologies | Machine Learning Intern | San Francisco, CA | https://go.vansh.nyc/27b
+60 | Kodiak Robotics | Software Internships - General Application | Mountain View, CA | https://job-boards.greenhouse.io/kodiak/jobs/4560162009
 59 | Motional | Engineer Intern - Infrastructure, Data Foundry | Pittsburgh, PA | https://motional.com/open-positions/?gh_jid=8238599003#/8238599003
+59 | Motional | Engineer Intern, Infrastructure, Onboard Operating System | Boston, MA, Pittsburgh, PA | https://go.vansh.nyc/26O
+58 | ManTech | C/C++ Developer Intern | Lexington Park, MD | https://mantech.avature.net/en_US/careers/JobDetail/67703
+56 | Callaway Golf | Artificial Intelligence Intern | Carlsbad, CA | https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029
+56 | Entergy | Student Intern - Data Scientist/Engineering | New Orleans, LA | https://jobs.entergy.com/job/New-Orleans-Summer-2027,-Student-Intern-(Data-ScientistEngineering)-Loui/1460543600/?ats=successfactors
+56 | Bessemer Trust | Software Engineer Intern | Woodbridge Township, NJ | https://myjobs.adp.com/bessemer/job/5001244571500
+56 | Rolls-Royce Motorcars | Production Digitalization Intern - Data / Computer Science | Woodruff, SC | https://jobs.bmwgroup.com/job/Woodruff-Production-Digitalization-(Data-Computer-Science)-Intern-(Summer-2027)-ID-83252/1463531833/?ats=successfactors
+56 | Rolls-Royce Motorcars | Digitalization Software Developer Intern | Woodruff, SC | https://jobs.bmwgroup.com/job/Woodruff-Digitalization-Software-Developer-Intern-(Summer-2027)-ID-83252/1463551533/?ats=successfactors
+56 | Seagate Technology | AFM Software and Data Analytics Development Intern | United States | https://seagatecareers.com/job/Bloomington-Summer-Intern-AFM-Software-and-Data-Analytics-Development-MN/1438719100/?ats=successfactors
+56 | Seagate Technology | Semiconductor Equipment Engineering Intern | United States | https://seagatecareers.com/job/Bloomington-Semiconductor-Equipment-Engineering-Summer-Intern-MN/1459002600/?ats=successfactors
+56 | Seagate Technology | Physical Intelligence Engineering Intern | Shakopee, MN | https://seagatecareers.com/job/Shakopee-Physical-Intelligence-Engineering-Intern-Summer-2027-MN/1453519900/?ats=successfactors
+56 | New Western Acquisitions | Software Development Intern | Irving, TX | https://go.vansh.nyc/26M
+56 | PURIS | Software Engineer Intern | Minneapolis, MN | https://go.vansh.nyc/26N
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
-5a9d5d5c9e4d23 | Tesla | Software Engineer Intern - Robotaxi Experience | https://www.tesla.com/careers/search/job/293427
-27de943040b446 | Tesla | Software Engineer Intern - Linux Update Systems | https://www.tesla.com/careers/search/job/293388
-f7af8ca7c3737e | Callaway Golf | Artificial Intelligence Intern | https://tcbrands.wd1.myworkdayjobs.com/callaway-careers/job/CGC---HQ---Carlsbad/Summer-2027-Internship---Artificial-Intelligence_JR2023-17029
+d72b36d6467b87 | Tesla | Software Engineer Intern - Integration Tools | https://www.tesla.com/careers/search/job/293543
+8e3975157ea367 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589
+46bd332734b0e7 | Bosch | Foundation Models Intern, AI/ML | https://go.vansh.nyc/27h
+916e5a472b0423 | Riddell | AI and Automation Intern | https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081
 d6a99a51c966d9 | NVIDIA | Research and Engineering Intern, Agentic Systems Intelligence – Summer 2027 | https://jobright.ai/jobs/info/6b07639708b131a5c657a0ef
-994df9b432094e | Cisco | Site Reliability Engineer I (Intern) - United States | https://careers.cisco.com/global/en/job/CISCISGLOBAL2029867EXTERNALENGLOBAL/Site-Reliability-Engineer-I-Intern-United-States
-8a83d3cfa10fb2 | Siemens Digital Industries Software | Strategic Student Program Infrastructure Security Software Engineering Intern | https://go.vansh.nyc/26y
-dce152494d3c1e | Tesla | Software Engineer Intern - Vehicle UI Development | https://www.tesla.com/careers/search/job/283995
-eb7010abd093c9 | Tesla | Computer Vision Engineer Intern - Cell Qualification | https://www.tesla.com/careers/search/job/293236
-e56a57df37c29d | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program
-961e5b7a645eba | Amazon | Junior Software Development Engineer Intern | https://amazon.jobs/en/jobs/10628427/jr-software-development-engineer-san-luis-obispo-ca-jr-developer-program
-54f673d290618e | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | https://amazon.jobs/en/jobs/10628342/jr-software-development-engineer-santa-cruz-ca-jr-developer-program
-def6718815598b | Amazon | Junior Software Development Engineer Intern | https://amazon.jobs/en/jobs/10633694/jr-software-development-engineer-san-diego-ca-jr-developer-program
-cb19f9f7fa6bd7 | Siemens Digital Industries Software | Strategic Student Program Software Engineering Intern | https://go.vansh.nyc/26w
 a9217985e11ade | Centerfield | Software Engineer Intern | https://go.vansh.nyc/26L
-04062a6d4d06e7 | NVIDIA | Developer Relations Intern, Physical AI | https://go.vansh.nyc/23v
+773f26fdf10c67 | NVIDIA | AI Factory Digital Twin Intern - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/AI-Factory-Digital-Twin-Intern---Summer-2027_JR2031587
+dc8b750fc297ad | NVIDIA | Surrogate Modeling Intern - AI Thermals - Fluids and Materials - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Surrogate-Modeling-Intern--AI-Thermals--Fluids-and-Materials---Summer-2027_JR2031670
+ba0cbc3b6c1bb5 | Tesla | Data Engineer Intern - Fleet Data, Self-Driving | https://www.tesla.com/careers/search/job/293527
+70aae6ae9fd622 | Rolls-Royce Motorcars | Software Engineer Co-op - Data/AI | https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors
+1daccfde77aba4 | Acima | Cybersecurity Intern | https://go.vansh.nyc/26J
+5a9d5d5c9e4d23 | Tesla | Software Engineer Intern - Robotaxi Experience | https://www.tesla.com/careers/search/job/293427
+13c2d48c556f1a | Tesla | Software Engineer Intern - SI Infrastructure | https://www.tesla.com/careers/search/job/293013
+27de943040b446 | Tesla | Software Engineer Intern - Linux Update Systems | https://www.tesla.com/careers/search/job/293388
+f8771a05add77c | Element Biosciences | Software Development Intern | https://job-boards.greenhouse.io/elementbiosciences/jobs/6293648004
