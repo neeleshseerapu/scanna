@@ -1,48 +1,48 @@
-scan at 2026-12-23 19:15 UTC
-total 2344 (swe 1681, ml 663, web finds 0, added from candidates 0)
-posted in last 24h: 13
-sources: SimplifyJobs list 835/1554; ATS feed (zshah101) 256/919; Vansh & Ouckah list 1025/2504; SpeedyApply SWE list 102/658; SpeedyApply AI list 80/792; Jobright SWE list 35/100; Zapply list 11/190
+scan at 2026-12-24 02:53 UTC
+total 2336 (swe 1660, ml 676, web finds 0, added from candidates 0)
+posted in last 24h: 15
+sources: SimplifyJobs list 839/1566; ATS feed (zshah101) 257/922; Vansh & Ouckah list 1032/2521; SpeedyApply SWE list 104/658; SpeedyApply AI list 80/792; Jobright SWE list 13/100; Zapply list 11/189
 
 TOP NEW (last 72h) — score | company | title | location | url
-76 | NVIDIA | Technical Marketing Engineer Intern - Physical AI | Santa Clara, CA | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675
+92 | ByteDance | Software Engineer Project Intern, AI Agent Security | San Jose, CA | https://go.vansh.nyc/28L
+76 | Adobe | GTM AI Engineer Intern | San Jose, CA | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
 72 | T-Mobile | Summer 2027 CyberSecurity Engineer Internship | Atlanta, Georgia | https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505
-70 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | Santa Clara, CA, United States | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589
 70 | Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | https://www.tesla.com/careers/search/job/293543
+70 | NVIDIA | Technical Marketing Engineer Intern - Physical AI | Santa Clara, CA | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675
 70 | Walmart | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together | https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170
 69 | Bosch | Software Engineer Intern, Agentic AI Platform | Sunnyvale, CA | https://go.vansh.nyc/27t
-66 | Synopsys | AI Intern | Sunnyvale, CA | https://synopsys.avature.net/careers/JobDetail/20168
-66 | Bosch | Foundation Models Intern, AI/ML | Sunnyvale, CA | https://go.vansh.nyc/27h
-66 | Lockheed Martin | AI Factory Apps Intern | Remote (US), United States | https://go.vansh.nyc/27C
+67 | Evolve Technology | Machine Learning Engineer Intern - Edge AI & Model Optimization | Waltham, MA | https://apply.workable.com/evolv-technology/j/46D1F60503/apply
+66 | Samsung Research America | 2027 Summer Intern, Security Research Engineer (KNOX) | 665 Clyde Avenue, Mountain View, CA | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002
 66 | Glenmede | Automation and AI Co-op | Philadelphia, PA | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=561085
+62 | OceanX | Data & AI Intern | NYC | https://job-boards.greenhouse.io/oceanx/jobs/6301295004
+62 | Wavestone | Internship Summer 2027 - Undergraduate Level (Cybersecurity) | Pittsburgh, PA, United States (Hybrid) | https://jobs.smartrecruiters.com/Wavestone1/744000168797987
+62 | Wavestone | Internship Summer 2027 - Undergraduate Level (Data & AI) | Pittsburgh, PA, United States (Hybrid) | https://jobs.smartrecruiters.com/Wavestone1/744000168801429
 62 | QuEra Computing | Applied AI Engineer Intern | Boston, MA | https://go.vansh.nyc/289
-62 | Koniag Cyber | Cybersecurity Intern | Minneapolis, MN | https://go.vansh.nyc/28b
-60 | Tapestry | 2027 Intern, Software Engineering (Backend) | New York, NY | https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002
-60 | Leidos | AI/Automation Development Intern, Assessment & Authorization | Remote (US), United States | https://go.vansh.nyc/27Q
+62 | Lockheed Martin | Cyber Software Engineer Intern | Herndon, VA | https://go.vansh.nyc/28v
+62 | Wavestone | Undergraduate Cybersecurity Intern | Pittsburgh, PA | https://go.vansh.nyc/28y
+60 | Bosch | Foundation Models Intern, AI/ML | Sunnyvale, CA | https://go.vansh.nyc/27h
+60 | Lockheed Martin | AI Factory Apps Intern | Remote (US), United States | https://go.vansh.nyc/27C
 59 | Robert Bosch LLC | Software Engineering Intern, Agentic AI Platform | Sunnyvale, CA | https://go.vansh.nyc/284
-56 | Riddell | AI and Automation Intern | Irving, TX | https://riddell.rec.pro.ukg.net/RID1500RIDD/JobBoard/3b55870f-22d3-4912-8882-1f10958c70f8/OpportunityDetail?opportunityId=b0a3617a-6af0-4898-9df1-891b07f24081
-56 | CYLNDR Studios | Junior Developer Intern | Durham, NC, NYC | https://job-boards.greenhouse.io/cylndrstudios/jobs/8510153
-56 | Infleqtion | Quantum Software Intern | Chicago, IL | https://apply.workable.com/infleqtion/j/EB77DE8198/apply
-56 | SPS Commerce | Software Engineer Intern | Minneapolis, MN | https://spscommerce.wd108.myworkdayjobs.com/SPS/job/US-MN-Minneapolis-Office/Software-Engineer-Intern_R-001689-1
-56 | Element Biosciences | Embedded System Intern | San Diego, CA | https://go.vansh.nyc/27N
+56 | Synopsys | AI Intern | Sunnyvale, CA | https://synopsys.avature.net/careers/JobDetail/20168
+56 | Veolia | Manufacturing Software Engineer Intern | Boulder, CO | https://jobs.smartrecruiters.com/Veolia/744000168774989
+56 | NetApp | AI Intern | San Jose, CA | https://go.vansh.nyc/28i
 56 | Motorola Solutions | Software System Technologist Intern - Summer 2027 Internship | Chicago, IL | https://motorolasolutions.wd5.myworkdayjobs.com/en-US/careers/job/Chicago-IL/Software-System-Technologist-Intern--Summer-2027-Internship-_R70840
-55 | Overview Energy | Embedded Systems Intern | Ashburn, VA | https://go.vansh.nyc/28h
-54 | AeroVironment | Software Engineer Intern | Simi Valley, CA | https://avav.wd1.myworkdayjobs.com/en-US/avav/job/Moorpark-CA/Software-Engineering-Intern_8620
-54 | United Educators | Data Engineer Intern | Bethesda, MD | https://www.ue.org/about-ue/careers/job-openings?gh_jid=5326313007
-52 | Rolls-Royce Motorcars | Software Engineer Co-op - Data/AI | Greenville, SC | https://jobs.bmwgroup.com/job/Greenville-IT-Software-Engineer-(DataAI)-Co-Op-(Summer-2027)-Sout/1463133533/?ats=successfactors
+54 | Leidos | AI/Automation Development Intern, Assessment & Authorization | Remote (US), United States | https://go.vansh.nyc/27Q
+54 | United Educators | Data Engineer Intern | Bethesda, MD | https://go.vansh.nyc/287
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
-1cfef0d306738c | NVIDIA | Technical Marketing Engineer Intern - Physical AI | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675
+a4f92fb1c2a943 | ByteDance | Software Engineer Project Intern, AI Agent Security | https://go.vansh.nyc/28L
+d475c403f298f1 | Adobe | GTM AI Engineer Intern | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
 56e9c215f124bf | T-Mobile | Summer 2027 CyberSecurity Engineer Internship | https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505
-8e3975157ea367 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589
 d72b36d6467b87 | Tesla | Software Engineer Intern - Integration Tools | https://www.tesla.com/careers/search/job/293543
+1cfef0d306738c | NVIDIA | Technical Marketing Engineer Intern - Physical AI | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675
 3210c7a862c835 | Walmart | Summer 2027 Corporate Intern: APD Automation Engineer | https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170
 53ce42b349f359 | Bosch | Software Engineer Intern, Agentic AI Platform | https://go.vansh.nyc/27t
-95d86aa69f346a | Synopsys | AI Intern | https://synopsys.avature.net/careers/JobDetail/20168
-46bd332734b0e7 | Bosch | Foundation Models Intern, AI/ML | https://go.vansh.nyc/27h
-a4fce74e22f920 | Lockheed Martin | AI Factory Apps Intern | https://go.vansh.nyc/27C
+d5d12ab9e93e58 | Evolve Technology | Machine Learning Engineer Intern - Edge AI & Model Optimization | https://apply.workable.com/evolv-technology/j/46D1F60503/apply
+b4dfd6531867ad | Samsung Research America | 2027 Summer Intern, Security Research Engineer (KNOX) | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002
 b5a5a682e20822 | Glenmede | Automation and AI Co-op | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=561085
+8e3975157ea367 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589
+a654e7df839766 | OceanX | Data & AI Intern | https://job-boards.greenhouse.io/oceanx/jobs/6301295004
+14d8c4b9495af6 | Wavestone | Internship Summer 2027 - Undergraduate Level (Cybersecurity) | https://jobs.smartrecruiters.com/Wavestone1/744000168797987
+06b088122baab5 | Wavestone | Internship Summer 2027 - Undergraduate Level (Data & AI) | https://jobs.smartrecruiters.com/Wavestone1/744000168801429
 34422a2cd297c0 | QuEra Computing | Applied AI Engineer Intern | https://go.vansh.nyc/289
-bb848449e52947 | Koniag Cyber | Cybersecurity Intern | https://go.vansh.nyc/28b
-5a9d5d5c9e4d23 | Tesla | Software Engineer Intern - Robotaxi Experience | https://www.tesla.com/careers/search/job/293427
-27de943040b446 | Tesla | Software Engineer Intern - Linux Update Systems | https://www.tesla.com/careers/search/job/293388
-01a87822e90274 | Tapestry | 2027 Intern, Software Engineering (Backend) | https://job-boards.greenhouse.io/tapestryenergy/jobs/8995772002
