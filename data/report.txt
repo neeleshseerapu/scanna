@@ -1,48 +1,48 @@
-scan at 2026-12-24 19:11 UTC
-total 2355 (swe 1673, ml 682, web finds 0, added from candidates 0)
-posted in last 24h: 17
-sources: SimplifyJobs list 843/1571; ATS feed (zshah101) 256/914; Vansh & Ouckah list 1034/2527; SpeedyApply SWE list 104/659; SpeedyApply AI list 84/795; Jobright SWE list 25/100; Zapply list 9/175
+scan at 2026-12-25 02:44 UTC
+total 2367 (swe 1683, ml 684, web finds 0, added from candidates 0)
+posted in last 24h: 6
+sources: SimplifyJobs list 844/1578; ATS feed (zshah101) 255/921; Vansh & Ouckah list 1044/2543; SpeedyApply SWE list 101/659; SpeedyApply AI list 84/795; Jobright SWE list 30/100; Zapply list 9/175
 
 TOP NEW (last 72h) — score | company | title | location | url
-92 | ByteDance | Software Engineer Project Intern, AI Agent Security | San Jose, CA | https://go.vansh.nyc/28L
-76 | Adobe | GTM AI Engineer Intern | San Jose, CA | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
-70 | NVIDIA | Technical Marketing Engineer Intern - Physical AI | Santa Clara, CA | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675
+82 | ByteDance | Software Engineer Project Intern, AI Agent Security | San Jose, CA | https://go.vansh.nyc/28L
+70 | Adobe | GTM AI Engineer Intern | San Jose, CA | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
 70 | Walmart | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together | https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170
-67 | Evolve Technology | Machine Learning Engineer Intern - Edge AI & Model Optimization | Waltham, MA | https://apply.workable.com/evolv-technology/j/46D1F60503/apply
 67 | Anyware Robotics | Robotics Infrastructure Software Intern | Fremont, CA | https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-ddb8e3fc-ed64-45c5-8a48-41c1a5125177
-66 | Guardant Health | Software AI Intern | Palo Alto, CA | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1
-66 | Guardant Health | Software AI Intern | Palo Alto, CA | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1
-66 | Guardant Health | AI/Data Science Intern | Palo Alto, CA | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1
-66 | Samsung Research America | 2027 Summer Intern, Security Research Engineer (KNOX) | 665 Clyde Avenue, Mountain View, CA | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002
 64 | Tesla | Software Engineer Intern - Integration Tools | Palo Alto, CA | https://www.tesla.com/careers/search/job/293543
-64 | Guardant Health | Web Applications Intern | Palo Alto, CA | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1
 63 | Bosch | Software Engineer Intern, Agentic AI Platform | Sunnyvale, CA | https://go.vansh.nyc/27t
-62 | OceanX | Data & AI Intern | NYC | https://job-boards.greenhouse.io/oceanx/jobs/6301295004
-62 | Lockheed Martin | Cyber Software Engineer Intern | Herndon, VA | https://go.vansh.nyc/28v
-62 | T-Mobile | Summer 2027 CyberSecurity Engineer Internship | Atlanta, Georgia | https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505
-60 | Guardant Health | Software Engineer Intern | Palo Alto, CA | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1
-60 | Bosch | Foundation Models Intern, AI/ML | Sunnyvale, CA | https://go.vansh.nyc/27h
-60 | Lockheed Martin | AI Factory Apps Intern | Remote (US), United States | https://go.vansh.nyc/27C
-56 | Synopsys | AI Intern | Sunnyvale, CA | https://synopsys.avature.net/careers/JobDetail/20168
+63 | West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern | Los Angeles, CA | https://go.vansh.nyc/28U
+57 | Evolve Technology | Machine Learning Engineer Intern - Edge AI & Model Optimization | Waltham, MA | https://apply.workable.com/evolv-technology/j/46D1F60503/apply
+56 | Guardant Health | Software AI Intern | Palo Alto, CA | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1
+56 | Guardant Health | Software AI Intern | Palo Alto, CA | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1
+56 | Guardant Health | AI/Data Science Intern | Palo Alto, CA | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1
 56 | Summit Credit Union | Software/Application Engineer Intern | Cottage Grove, WI | https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=0ba347f1-3fac-4563-9b78-7a0ea9c92cf6
 56 | Evolve Technology | Applied Scientist Intern - CV & Sensor Fusion | Waltham, MA | https://apply.workable.com/evolv-technology/j/D87892FB3B/apply
-56 | NetApp | AI Intern | San Jose, CA | https://go.vansh.nyc/28i
-56 | Zions Bancorporation | Software Engineer Intern | Midvale, UT | https://go.vansh.nyc/28N
+56 | Samsung Research America | 2027 Summer Intern, Security Research Engineer (KNOX) | 665 Clyde Avenue, Mountain View, CA | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002
+56 | Lockheed Martin | Cyber Software Engineer Intern | Herndon, VA | https://go.vansh.nyc/28v
 56 | Evolve Technology | Applied Scientist Intern, CV and Sensor Fusion | Waltham, MA | https://go.vansh.nyc/28Q
+56 | Evolv Technologies | Applied Scientist Intern, CV & Sensor Fusion | Waltham, MA | https://go.vansh.nyc/298
+56 | Glenmede | Automation and AI Co-op | Philadelphia, PA | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=91a10898-d8ce-4d8a-8e43-34624df15cff&jobId=561085
+56 | Neurocrine Biosciences | Medical Writing AI Innovation Intern | San Diego, CA | https://neurocrine.wd5.myworkdayjobs.com/en-US/neurocrinecareers/job/US-CA-San-Diego/Medical-Writing-AI-Innovation-Intern_R7609
+56 | T-Mobile | Summer 2027 CyberSecurity Engineer Internship | Atlanta, Georgia | https://tmobile.wd1.myworkdayjobs.com/External/job/Atlanta-Georgia/Summer-2027-CyberSecurity-Engineer-Internship_REQ386505
+55 | West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern | New York, NY | https://go.vansh.nyc/28T
+54 | Guardant Health | Web Applications Intern | Palo Alto, CA | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1
+53 | Robert Bosch LLC | Software Engineering Intern, Agentic AI Platform | Sunnyvale, CA | https://go.vansh.nyc/284
+52 | OceanX | Data & AI Intern | NYC | https://job-boards.greenhouse.io/oceanx/jobs/6301295004
+52 | Wavestone | Internship Summer 2027 - Undergraduate Level (Cybersecurity) | Pittsburgh, PA, United States (Hybrid) | https://jobs.smartrecruiters.com/Wavestone1/744000168797987
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
 a4f92fb1c2a943 | ByteDance | Software Engineer Project Intern, AI Agent Security | https://go.vansh.nyc/28L
 d475c403f298f1 | Adobe | GTM AI Engineer Intern | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
-1cfef0d306738c | NVIDIA | Technical Marketing Engineer Intern - Physical AI | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675
 3210c7a862c835 | Walmart | Summer 2027 Corporate Intern: APD Automation Engineer | https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170
-d5d12ab9e93e58 | Evolve Technology | Machine Learning Engineer Intern - Edge AI & Model Optimization | https://apply.workable.com/evolv-technology/j/46D1F60503/apply
 83b23ed96e6373 | Anyware Robotics | Robotics Infrastructure Software Intern | https://jobs.gusto.com/postings/anyware-robotics-robotics-infrastructure-software-intern-ddb8e3fc-ed64-45c5-8a48-41c1a5125177
-8f90965a33fe53 | Guardant Health | Software AI Intern | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101696-1
-03ada625c5044a | Guardant Health | Software AI Intern | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-AI-Intern_R-101694-1
-2ed71e56d09ba5 | Guardant Health | AI/Data Science Intern | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1
-b4dfd6531867ad | Samsung Research America | 2027 Summer Intern, Security Research Engineer (KNOX) | https://job-boards.greenhouse.io/samsungresearchamericainternship/jobs/8993554002
 d72b36d6467b87 | Tesla | Software Engineer Intern - Integration Tools | https://www.tesla.com/careers/search/job/293543
-7eedbf369e6d57 | Guardant Health | Web Applications Intern | https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Web-Applications-Intern_R-101704-1
 8e3975157ea367 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589
+1cfef0d306738c | NVIDIA | Technical Marketing Engineer Intern - Physical AI | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675
 53ce42b349f359 | Bosch | Software Engineer Intern, Agentic AI Platform | https://go.vansh.nyc/27t
-a654e7df839766 | OceanX | Data & AI Intern | https://job-boards.greenhouse.io/oceanx/jobs/6301295004
+ed38bbb3953a19 | West Monroe | Cybersecurity & Cloud and Infrastructure Consulting Intern | https://go.vansh.nyc/28U
+5a9d5d5c9e4d23 | Tesla | Software Engineer Intern - Robotaxi Experience | https://www.tesla.com/careers/search/job/293427
+27de943040b446 | Tesla | Software Engineer Intern - Linux Update Systems | https://www.tesla.com/careers/search/job/293388
+1575c96ba7119c | TikTok | Platform & Automation - Project Intern - TikTok AI Data Service and Operations - 2027 Start | https://lifeattiktok.com/search/7716609901754370357
+dce152494d3c1e | Tesla | Software Engineer Intern - Vehicle UI Development | https://www.tesla.com/careers/search/job/283995
+eb7010abd093c9 | Tesla | Computer Vision Engineer Intern - Cell Qualification | https://www.tesla.com/careers/search/job/293236
+e56a57df37c29d | Amazon | Junior Software Development Engineer Intern - Jr. Developer Program | https://amazon.jobs/en/jobs/10629594/jr-software-development-engineer-sunnyvale-ca-jr-developer-program
