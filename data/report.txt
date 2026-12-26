@@ -1,17 +1,19 @@
-scan at 2026-12-25 18:57 UTC
-total 2403 (swe 1706, ml 697, web finds 0, added from candidates 0)
-posted in last 24h: 40
-sources: SimplifyJobs list 865/1619; ATS feed (zshah101) 254/914; Vansh & Ouckah list 1048/2563; SpeedyApply SWE list 111/679; SpeedyApply AI list 87/810; Jobright SWE list 29/99; Zapply list 9/175
+scan at 2026-12-26 02:35 UTC
+total 2402 (swe 1710, ml 692, web finds 0, added from candidates 0)
+posted in last 24h: 52
+sources: SimplifyJobs list 882/1660; ATS feed (zshah101) 251/914; Vansh & Ouckah list 1047/2586; SpeedyApply SWE list 103/679; SpeedyApply AI list 82/810; Jobright SWE list 28/99; Zapply list 9/175
 
 TOP NEW (last 72h) — score | company | title | location | url
-82 | ByteDance | Software Engineer Project Intern, AI Agent Security | San Jose, CA | https://go.vansh.nyc/28L
 79 | Siemens | Infrastructure & Security Software Engineer Intern - Electronic Board Systems | Remote (US) | https://siemens.avature.net/en_US/externaljobs/JobDetail/532871
 76 | IBM | AI Foundations Research Intern - Software Engineer | Cambridge, MA, San Jose, CA | https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307
 76 | IBM | AI Software Engineer Intern | San Jose, CA, Durham, NC | https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214
 76 | IBM | AI Foundations Research Intern - Research Scientist | Cambridge, MA, San Jose, CA | https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827
+76 | ByteDance | Software Engineer Project Intern, AI Agent Security | San Jose, CA | https://go.vansh.nyc/28L
 74 | Siemens | Software Engineer Intern - Product Engineering Software | Costa Mesa, CA | https://siemens.avature.net/en_US/externaljobs/JobDetail/532917
 72 | Siemens | AI Software Developer Intern - T&I | Mason, OH | https://siemens.avature.net/en_US/externaljobs/JobDetail/531443
-70 | Adobe | GTM AI Engineer Intern | San Jose, CA | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
+72 | Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | https://lockheedmartin.eightfold.ai/careers/job/996477642584
+72 | Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | https://lockheedmartin.eightfold.ai/careers/job/996477645419
+72 | Lockheed Martin | AI Software Engineer Intern, Enterprise Business Services | United States | https://go.vansh.nyc/29N
 70 | Siemens | Software Development Intern - Simulation and Test Solutions | Remote (US) | https://siemens.avature.net/en_US/externaljobs/JobDetail/531928
 70 | IBM | Back End Developer Intern | Poughkeepsie, NY | https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876
 70 | IBM | Data Engineer Intern - AI & Analytics | Baton Rouge, LA | https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818
@@ -27,22 +29,20 @@ TOP NEW (last 72h) — score | company | title | location | url
 66 | IBM | Application Developer Intern - Oracle | Baton Rouge, LA | https://careers.ibm.com/en_US/careers/JobDetail?jobId=128790
 66 | Siemens | Software Development Intern - LCS | Mason, OH | https://siemens.avature.net/en_US/externaljobs/JobDetail/532095
 66 | Siemens | Software Developer Intern - Lifecycle Collaboration Software | Mason, OH | https://siemens.avature.net/en_US/externaljobs/JobDetail/531442
-66 | Siemens | Software Development Intern - LCS | Mason, OH | https://siemens.avature.net/en_US/externaljobs/JobDetail/526187
-66 | Siemens | Software Development Intern - Lifecycle Collaboration Software | Troy, MI, Livonia, MI | https://siemens.avature.net/en_US/externaljobs/JobDetail/532096
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
-a4f92fb1c2a943 | ByteDance | Software Engineer Project Intern, AI Agent Security | https://go.vansh.nyc/28L
 0bf06b2cd06194 | Siemens | Infrastructure & Security Software Engineer Intern - Electronic Board Systems | https://siemens.avature.net/en_US/externaljobs/JobDetail/532871
 c7eaf930dcd42b | IBM | AI Foundations Research Intern - Software Engineer | https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307
 5bc991532f3003 | IBM | AI Software Engineer Intern | https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214
 96d7c326ebdf0c | IBM | AI Foundations Research Intern - Research Scientist | https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827
+a4f92fb1c2a943 | ByteDance | Software Engineer Project Intern, AI Agent Security | https://go.vansh.nyc/28L
 0bc4432c6305db | Siemens | Software Engineer Intern - Product Engineering Software | https://siemens.avature.net/en_US/externaljobs/JobDetail/532917
 55a219224271e1 | Siemens | AI Software Developer Intern - T&I | https://siemens.avature.net/en_US/externaljobs/JobDetail/531443
-d475c403f298f1 | Adobe | GTM AI Engineer Intern | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
+dd59ed95add8b3 | Lockheed Martin | Cyber Software Engineer Intern - Space | https://lockheedmartin.eightfold.ai/careers/job/996477642584
+de140190d483e7 | Lockheed Martin | Cyber Software Engineer Intern - Space | https://lockheedmartin.eightfold.ai/careers/job/996477645419
+08e0904ace375c | Lockheed Martin | AI Software Engineer Intern, Enterprise Business Services | https://go.vansh.nyc/29N
 61cc96fe6a0cc4 | Siemens | Software Development Intern - Simulation and Test Solutions | https://siemens.avature.net/en_US/externaljobs/JobDetail/531928
 a13e635e2d2562 | IBM | Back End Developer Intern | https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876
 449e05f5258dc6 | IBM | Data Engineer Intern - AI & Analytics | https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818
 1a957a84a69422 | IBM | Software Developer Intern | https://careers.ibm.com/en_US/careers/JobDetail?jobId=128497
 324e67e4803602 | IBM | Data Engineer Intern - AI & Analytics | https://careers.ibm.com/en_US/careers/JobDetail?jobId=129628
-c29fe038413bc0 | Siemens | Physical Design & Product Engineering Intern, EDA | https://go.vansh.nyc/29p
-a64942fbedde6d | IBM | Quantum Control Distributed Runtime Intern | https://careers.ibm.com/en_US/careers/JobDetail?jobId=133145
