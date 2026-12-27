@@ -1,49 +1,48 @@
-scan at 2026-12-26 17:48 UTC
-total 2173 (swe 1575, ml 598, web finds 0, added from candidates 0)
-posted in last 24h: 53
-sources: SimplifyJobs list 940/1790; ATS feed (zshah101) 0/0 FAILED; Vansh & Ouckah list 1085/2617; SpeedyApply SWE list 129/670; SpeedyApply AI list 0/0 FAILED; Jobright SWE list 19/99; Zapply list 0/0 FAILED
-errors: ATS feed (zshah101): curl: (22) The requested URL returned error: 503 | SpeedyApply AI list: curl: (22) The requested URL returned error: 503 | Zapply list: curl: (22) The requested URL returned error: 503
+scan at 2026-12-27 01:51 UTC
+total 2455 (swe 1741, ml 714, web finds 0, added from candidates 0)
+posted in last 24h: 44
+sources: SimplifyJobs list 948/1803; ATS feed (zshah101) 254/915; Vansh & Ouckah list 1056/2629; SpeedyApply SWE list 99/670; SpeedyApply AI list 76/807; Jobright SWE list 11/99; Zapply list 11/175
 
 TOP NEW (last 72h) — score | company | title | location | url
-76 | ByteDance | Software Engineer Project Intern, AI Agent Security | San Jose, CA | https://go.vansh.nyc/28L
-72 | Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | https://lockheedmartin.eightfold.ai/careers/job/996477642584
-72 | Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | https://lockheedmartin.eightfold.ai/careers/job/996477645419
-72 | Lockheed Martin | AI Software Engineer Intern, Enterprise Business Services | United States | https://go.vansh.nyc/29N
+70 | Walmart | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together | https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170
 69 | Siemens | Infrastructure & Security Software Engineer Intern - Electronic Board Systems | Remote (US) | https://siemens.avature.net/en_US/externaljobs/JobDetail/532871
 66 | IBM | AI Foundations Research Intern - Software Engineer | Cambridge, MA, San Jose, CA | https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307
 66 | IBM | AI Software Engineer Intern | San Jose, CA, Durham, NC | https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214
 66 | IBM | AI Foundations Research Intern - Research Scientist | Cambridge, MA, San Jose, CA | https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827
-66 | Lockheed Martin | Engineering Intern - RMS Core | Mt Laurel Township, NJ | https://lockheedmartin.eightfold.ai/careers/job/996478131488
-66 | Lockheed Martin | Software Engineer Intern - Technical, Space | Herndon, VA | https://lockheedmartin.eightfold.ai/careers/job/996477645556
-66 | Lockheed Martin | Software Engineer Intern - RMS Core | Orlando, FL | https://lockheedmartin.eightfold.ai/careers/job/996478761923
-66 | Lockheed Martin | Software Engineer Intern - RMS Core | Orlando, FL | https://lockheedmartin.eightfold.ai/careers/job/996478758564
-66 | Lockheed Martin | Software Engineer Intern - Space | Littleton, CO | https://lockheedmartin.eightfold.ai/careers/job/996477854794
 66 | Sephora | Applied AI & Automation Intern | SF | https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors
+66 | Advanced Assembly Products | AI & Automation Engineer Intern | Van Buren Twp, MI | https://go.vansh.nyc/2b0
 64 | Siemens | Software Engineer Intern - Product Engineering Software | Costa Mesa, CA | https://siemens.avature.net/en_US/externaljobs/JobDetail/532917
 62 | Siemens | AI Software Developer Intern - T&I | Mason, OH | https://siemens.avature.net/en_US/externaljobs/JobDetail/531443
-62 | Stellantis | Product Design Office – AI Design Intern - PDO | Auburn Hills, MI | https://myjobs.adp.com/stellantisexternalcx/cx/job-details?reqId=5001221690206
+62 | Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | https://lockheedmartin.eightfold.ai/careers/job/996477642584
+62 | Lockheed Martin | Cyber Software Engineer Intern - Space | Herndon, VA | https://lockheedmartin.eightfold.ai/careers/job/996477645419
 62 | MIT Lincoln Laboratory | Summer Research Program Intern - AI and Geospatial Analysis for Natural Hazards | Lexington, MA | https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-and-Geospatial-Analysis-for-Natural-Hazards-(04-47)-MA-02420/1442894100/?ats=successfactors
 62 | MIT Lincoln Laboratory | Summer Research Program Intern - AI & Machine Learning Researcher, Group | Lexington, MA | https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-AI-&-Machine-Learning-Researcher-(Group-05-52)-MA-02420/1438250000/?ats=successfactors
 62 | SPX Technologies | Software Engineer Generative AI Intern | Elk Grove Village, IL | https://careers.spx.com/job/Elk-Grove-Village-Software-Engineering-Generative-AI-Intern-Illi-60007/1448606800/?ats=successfactors
 62 | Hubbell | Engineering Intern - AI Software | Herndon, VA | https://careers.hubbell.com/job/Herndon-2027-Summer-Intern-Engineering-AI-Software-VA-20171/1451158000/?ats=successfactors
 62 | New York Power Authority | AI Engineer Intern | White Plains, NY | https://careers.nypa.gov/job/White-Plains-AI-Engineer-Intern-NY-10601/1448789900/?ats=successfactors
 62 | Linde | AI/Digital Intern | Tonawanda, NY | https://linde.csod.com/ux/ats/careersite/23/requisition/33618/application?c=linde
+62 | Lockheed Martin | AI Software Engineer Intern, Enterprise Business Services | United States | https://go.vansh.nyc/29N
 62 | MIT Lincoln Laboratory | Research Program Intern, AI & Machine Learning Researcher | Lexington, MA | https://go.vansh.nyc/2ac
+62 | Fishbeck | Data Science and AI/Machine Learning Intern | Grand Rapids, MI | https://go.vansh.nyc/2aZ
 61 | MIT Lincoln Laboratory | Summer Research Program Intern - Embedded and AI Systems Group | Lexington, MA | https://careers.ll.mit.edu/job/Lexington-Summer-Research-Program-Intern-2027,-Embedded-and-AI-Systems-(Group-10-02)-MA-02420/1452673700/?ats=successfactors
+61 | MIT Lincoln Laboratory | Research Program Intern, Embedded and AI Systems | Lexington, MA | https://go.vansh.nyc/2ab
+60 | Siemens | Software Development Intern - Simulation and Test Solutions | Remote (US) | https://siemens.avature.net/en_US/externaljobs/JobDetail/531928
+60 | IBM | Back End Developer Intern | Poughkeepsie, NY | https://careers.ibm.com/en_US/careers/JobDetail?jobId=130876
+60 | IBM | Data Engineer Intern - AI & Analytics | Baton Rouge, LA | https://careers.ibm.com/en_US/careers/JobDetail?jobId=128818
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
-a4f92fb1c2a943 | ByteDance | Software Engineer Project Intern, AI Agent Security | https://go.vansh.nyc/28L
-dd59ed95add8b3 | Lockheed Martin | Cyber Software Engineer Intern - Space | https://lockheedmartin.eightfold.ai/careers/job/996477642584
-de140190d483e7 | Lockheed Martin | Cyber Software Engineer Intern - Space | https://lockheedmartin.eightfold.ai/careers/job/996477645419
-08e0904ace375c | Lockheed Martin | AI Software Engineer Intern, Enterprise Business Services | https://go.vansh.nyc/29N
+3210c7a862c835 | Walmart | Summer 2027 Corporate Intern: APD Automation Engineer | https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170
 0bf06b2cd06194 | Siemens | Infrastructure & Security Software Engineer Intern - Electronic Board Systems | https://siemens.avature.net/en_US/externaljobs/JobDetail/532871
+a4f92fb1c2a943 | ByteDance | Software Engineer Project Intern, AI Agent Security | https://go.vansh.nyc/28L
 c7eaf930dcd42b | IBM | AI Foundations Research Intern - Software Engineer | https://careers.ibm.com/en_US/careers/JobDetail?jobId=131307
 5bc991532f3003 | IBM | AI Software Engineer Intern | https://careers.ibm.com/en_US/careers/JobDetail?jobId=137214
 96d7c326ebdf0c | IBM | AI Foundations Research Intern - Research Scientist | https://careers.ibm.com/en_US/careers/JobDetail?jobId=131827
-fb8b35dc48bae9 | Lockheed Martin | Engineering Intern - RMS Core | https://lockheedmartin.eightfold.ai/careers/job/996478131488
-edb19fe7814619 | Lockheed Martin | Software Engineer Intern - Technical, Space | https://lockheedmartin.eightfold.ai/careers/job/996477645556
-b21c35e4089fdc | Lockheed Martin | Software Engineer Intern - RMS Core | https://lockheedmartin.eightfold.ai/careers/job/996478761923
-071120fb353a5f | Lockheed Martin | Software Engineer Intern - RMS Core | https://lockheedmartin.eightfold.ai/careers/job/996478758564
-57ab22a788a22d | Lockheed Martin | Software Engineer Intern - Space | https://lockheedmartin.eightfold.ai/careers/job/996477854794
 db8acae57ccf9e | Sephora | Applied AI & Automation Intern | https://jobs.sephora.com/USA/job/San-Francisco-Intern,-Applied-AI-&-Automation-CA-USA_519957/1371172855/?ats=successfactors
+fcdee23c328ce6 | Advanced Assembly Products | AI & Automation Engineer Intern | https://go.vansh.nyc/2b0
 0bc4432c6305db | Siemens | Software Engineer Intern - Product Engineering Software | https://siemens.avature.net/en_US/externaljobs/JobDetail/532917
+8e3975157ea367 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589
+1cfef0d306738c | NVIDIA | Technical Marketing Engineer Intern - Physical AI | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675
+d475c403f298f1 | Adobe | GTM AI Engineer Intern | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
+55a219224271e1 | Siemens | AI Software Developer Intern - T&I | https://siemens.avature.net/en_US/externaljobs/JobDetail/531443
+dd59ed95add8b3 | Lockheed Martin | Cyber Software Engineer Intern - Space | https://lockheedmartin.eightfold.ai/careers/job/996477642584
+de140190d483e7 | Lockheed Martin | Cyber Software Engineer Intern - Space | https://lockheedmartin.eightfold.ai/careers/job/996477645419
