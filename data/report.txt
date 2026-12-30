@@ -1,48 +1,48 @@
-scan at 2026-12-29 20:24 UTC
-total 2512 (swe 1781, ml 731, web finds 0, added from candidates 0)
-posted in last 24h: 26
-sources: SimplifyJobs list 967/1865; ATS feed (zshah101) 249/919; Vansh & Ouckah list 1078/2669; SpeedyApply SWE list 111/686; SpeedyApply AI list 77/812; Jobright SWE list 20/99; Zapply list 10/176
+scan at 2026-12-30 02:57 UTC
+total 2515 (swe 1779, ml 736, web finds 0, added from candidates 0)
+posted in last 24h: 16
+sources: SimplifyJobs list 968/1866; ATS feed (zshah101) 251/927; Vansh & Ouckah list 1080/2674; SpeedyApply SWE list 111/686; SpeedyApply AI list 76/812; Jobright SWE list 20/99; Zapply list 9/177
 
 TOP NEW (last 72h) — score | company | title | location | url
 86 | Qualcomm | Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams | Boulder, CO, San Diego, CA | https://qualcomm.eightfold.ai/careers/job/446723037891
 86 | Qualcomm | Machine Learning / AI Engineer Intern, Government Technologies | Boulder, CO, San Diego, CA | https://go.vansh.nyc/2cC
-67 | Mobius Logic | Computational Research & Autonomous Systems Intern | Remote (US) | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845
+66 | Sharp Electronics | AI & Automation Intern | Montvale, NJ | https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009
 65 | Jack Henry | AI Platform Support Engineer Intern | Allen, TX, Springfield, MO | https://jackhenry.avature.net/careers/JobDetail/17712
-62 | Boston Children's Hospital | AI + Healthcare Intern - COACH College Program | Boston, MA | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854
-62 | Cologix | Data Center AI and Software Development Intern | Columbus, OH | https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply
-62 | Cologix | Software Development Intern, Data Center AI | Columbus, OH | https://go.vansh.nyc/2ce
-60 | Codal | Full Stack Software Engineer Intern | Chicago, IL | http://codal.jobs/?gh_jid=5520773008
+62 | Loop | AI Software Engineer Intern | Chicago, IL | https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1
+62 | Loop | AI Software Engineer Intern | SF | https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706
+62 | Loop | AI Software Engineer Intern | NYC | https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe
 60 | Walmart | Summer 2027 Corporate Intern: APD Automation Engineer | (USA) Together | https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170
 59 | Woven by Toyota | Software Engineer Intern, Tooling | Ann Arbor, MI | https://go.vansh.nyc/2cq
-56 | Boston Children's Hospital | Innovation Intern - COACH College Program | Boston, MA | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3778055
-56 | Boston Children's Hospital | Machine Learning in Brain Image Analysis Intern - COACH College | Boston, MA | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767774
-56 | Boston Children's Hospital | Software Engineer Intern | Boston, MA | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3777762
-56 | BAE Systems | Software Intern 2 | Manchester, NH, Nashua, NH | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=302042
-56 | BAE Systems | Software Engineer 1 Intern | United States | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=25771&siteid=5403&PageType=JobDetails&jobid=308347
-56 | Altis | Software Engineering Intern | NYC | https://jobs.ashbyhq.com/altis/f791ece4-24ba-4c08-bdad-6f2e5a6c90d7/application?embed=true
+57 | Mobius Logic | Computational Research & Autonomous Systems Intern | Remote (US) | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845
 56 | Forj Medical | Software Engineer Intern - Summer 2027 | Vadnais Heights, MN | https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1073
 56 | Forj Medical | Design Software Engineer Intern | St Paul, MN | https://jobs.dayforcehcm.com/en-US/minnetronix/candidateportal/jobs/1085
-56 | Bitdeer | Research Engineer Intern, Model Efficiency | Austin, TX | https://go.vansh.nyc/2cd
-56 | Redwire | Software Engineer Intern | Centennial, CO | https://go.vansh.nyc/2ch
-56 | Oshkosh | Digital Technology Intern, Application Development | Roy, UT | https://go.vansh.nyc/2ck
 56 | Woven by Toyota | Software Engineer Intern, Embedded | Palo Alto, CA, Ann Arbor, MI | https://go.vansh.nyc/2cr
 56 | Redwire | Simulation Software Engineer Intern | Denver, CO | https://go.vansh.nyc/2cz
+56 | Precision Strip | Software Developer Intern | Minster, OH | https://go.vansh.nyc/2cP
+56 | L3Harris Technologies | Software Engineering Intern | Lynchburg, VA | https://go.vansh.nyc/2cU
 56 | Xpansiv | DevOps Intern - February- April 2027 | New York City, NY | https://jobs.lever.co/Xpansiv%20/08b36c40-254b-4579-b2f2-19463e6ed2c3
-52 | Genentech | Applied AI for In Vivo Scientific Workflows Intern | South SF | https://roche.wd3.myworkdayjobs.com/ROG-A2O-GENE/job/South-San-Francisco/XMLNAME-2027-Summer-Intern---Applied-AI-for-In-Vivo-Scientific-Workflows_202612-133248
+52 | RWE | AI Engineer Intern | Austin, TX, Chicago, IL | https://jobs.rwe.com/RWE/job/Austin-AI-Engineer-Intern,-Summer-2027-TX-78702/1462720233/?ats=successfactors
+52 | Boston Children's Hospital | AI + Healthcare Intern - COACH College Program | Boston, MA | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854
+52 | Cologix | Data Center AI and Software Development Intern | Columbus, OH | https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply
+52 | Knights of Columbus | Data Analytics & AI Intern | New Haven, CT | https://go.vansh.nyc/2bQ
+52 | J. Wagner | Analytics and AI Intern | Plymouth, MN | https://go.vansh.nyc/2ca
+52 | Cologix | Software Development Intern, Data Center AI | Columbus, OH | https://go.vansh.nyc/2ce
+52 | Magma Space | Embedded Software Engineering Intern | Washington, DC | https://go.vansh.nyc/2co
+52 | Takeda | AI/ML for Drug Discovery Intern | Cambridge, MA | https://go.vansh.nyc/2cT
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
 f511eee61d1a1d | Qualcomm | Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams | https://qualcomm.eightfold.ai/careers/job/446723037891
 7a811e25384451 | Qualcomm | Machine Learning / AI Engineer Intern, Government Technologies | https://go.vansh.nyc/2cC
 a4f92fb1c2a943 | ByteDance | Software Engineer Project Intern, AI Agent Security | https://go.vansh.nyc/28L
-13dab8d014870c | Mobius Logic | Computational Research & Autonomous Systems Intern | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845
+bbe2d945163070 | Sharp Electronics | AI & Automation Intern | https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009
 a076cc1eac7c25 | Jack Henry | AI Platform Support Engineer Intern | https://jackhenry.avature.net/careers/JobDetail/17712
-d475c403f298f1 | Adobe | GTM AI Engineer Intern | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
-8b9680a8eb3099 | Boston Children's Hospital | AI + Healthcare Intern - COACH College Program | https://sjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=368&siteid=5839&PageType=JobDetails&jobid=3767854
-71fe1519d27093 | Cologix | Data Center AI and Software Development Intern | https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9/apply
-7c42468541e02a | Cologix | Software Development Intern, Data Center AI | https://go.vansh.nyc/2ce
-0ef2e727ad805e | Codal | Full Stack Software Engineer Intern | http://codal.jobs/?gh_jid=5520773008
+e2441177c69aaf | Loop | AI Software Engineer Intern | https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1
+ced4264d459846 | Loop | AI Software Engineer Intern | https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706
+9ef06a0d35ced2 | Loop | AI Software Engineer Intern | https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe
 3210c7a862c835 | Walmart | Summer 2027 Corporate Intern: APD Automation Engineer | https://walmart.wd504.myworkdayjobs.com/WalmartExternal/job/USA-Together-Building-AR-Bentonville-Home-Office/Summer-2027-Corporate-Intern--APD-Automation-Engineer_R-2630170
 1ae604cb2b46e9 | Woven by Toyota | Software Engineer Intern, Tooling | https://go.vansh.nyc/2cq
 1575c96ba7119c | TikTok | Platform & Automation - Project Intern - TikTok AI Data Service and Operations - 2027 Start | https://lifeattiktok.com/search/7716609901754370357
 8e3975157ea367 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589
 1cfef0d306738c | NVIDIA | Technical Marketing Engineer Intern - Physical AI | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675
+d475c403f298f1 | Adobe | GTM AI Engineer Intern | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
+13dab8d014870c | Mobius Logic | Computational Research & Autonomous Systems Intern | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845
