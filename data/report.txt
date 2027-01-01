@@ -1,48 +1,48 @@
-scan at 2026-12-31 20:08 UTC
-total 2508 (swe 1773, ml 735, web finds 0, added from candidates 0)
-posted in last 24h: 16
-sources: SimplifyJobs list 958/1870; ATS feed (zshah101) 251/926; Vansh & Ouckah list 1076/2689; SpeedyApply SWE list 119/720; SpeedyApply AI list 80/865; Jobright SWE list 17/99; Zapply list 7/173
+scan at 2027-01-01 03:09 UTC
+total 2510 (swe 1778, ml 732, web finds 0, added from candidates 0)
+posted in last 24h: 7
+sources: SimplifyJobs list 957/1868; ATS feed (zshah101) 250/925; Vansh & Ouckah list 1076/2689; SpeedyApply SWE list 118/720; SpeedyApply AI list 80/865; Jobright SWE list 22/99; Zapply list 7/173
 
 TOP NEW (last 72h) — score | company | title | location | url
-72 | Nuro | 2027 Summer Intern, Embedded Software Engineer | Mountain View, California (HQ) | https://nuro.ai/careersitem?gh_jid=8470421
 70 | Qualcomm | Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams | Boulder, CO, San Diego, CA | https://qualcomm.eightfold.ai/careers/job/446723037891
 70 | Qualcomm | Machine Learning / AI Engineer Intern, Government Technologies | Boulder, CO, San Diego, CA | https://go.vansh.nyc/2cC
 64 | NVIDIA | Developer Relations Manager Intern - CSP Team - Summer 2027 | Santa Clara, CA | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048
-62 | Brooks Running | AI & Data Innovation Intern | Seattle, WA | https://careers.brooksrunning.com/us/en/job/P-100099
+62 | Nuro | 2027 Summer Intern, Embedded Software Engineer | Mountain View, California (HQ) | https://nuro.ai/careersitem?gh_jid=8470421
+62 | Overwatch Imaging | Computer Vision Intern, Computer Vision/AI | Hood River, OR | https://go.vansh.nyc/2dW
 62 | NODA AI | 2027 Summer Internship - NODA AI | Austin, TX +1 | https://jobs.ashbyhq.com/noda-ai/22ec91cc-ce2a-4967-ab55-46ccbb712be1
-60 | Kinetic Vision | Web and Cloud Co-op | Cincinnati, OH | https://go.vansh.nyc/2dn
-60 | Woven by Toyota | Software Engineer, Full Stack Intern | Ann Arbor, MI | https://go.vansh.nyc/2ds
-60 | Qualitest | Software Development Intern | Remote (US), United States | https://go.vansh.nyc/2dy
 60 | Avary.ai | Full-Stack Software Engineer Intern | United States | https://app.dover.io/apply/job/f1cf1075-41dc-413b-bf24-eee80a9a17b0/
-56 | Kinetic Vision | Engineering Applications Development Co-op | Cincinnati, OH | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1
-56 | Idaho National Laboratory | Automated Spectrum Test System Development Intern - Aspect | Idaho Falls, ID | https://elhe.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/pro/job/2544
+56 | ICCU | Software Development Intern | Meridian, ID | https://go.vansh.nyc/2dU
+56 | ICCU | Software Development Intern | Chubbuck, ID | https://go.vansh.nyc/2dV
 56 | Zingage | ‍ Software Engineer - Intern or Co-Op | New York City, NY | https://app.dover.io/apply/job/a55e79fc-1450-4b6b-966b-512c65eeaca3/
-54 | Genmab | Data Engineer and Analyst Intern, Databricks | Princeton, NJ | https://go.vansh.nyc/2dm
 54 | Moog | Intern - Software Engineering | Torrance, CA | https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102
-52 | Loop | AI Software Engineer Intern | Chicago, IL | https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1
-52 | Loop | AI Software Engineer Intern | SF | https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706
-52 | Loop | AI Software Engineer Intern | NYC | https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe
+52 | Brooks Running | AI & Data Innovation Intern | Seattle, WA | https://careers.brooksrunning.com/us/en/job/P-100099
 52 | CNH Industrial | Firmware Software Intern | Oak Brook, IL | https://go.vansh.nyc/2dQ
-51 | Mobius Logic | Computational Research & Autonomous Systems Intern | Remote (US) | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4755845
 50 | Sharp Electronics | AI & Automation Intern | Montvale, NJ | https://job-boards.greenhouse.io/sharpelectronics/jobs/4562130009
-50 | The Kresge Foundation | Information Technology Intern | Troy, MI | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=87274f4c-cc7a-4ce9-97ab-d86186933f96&jobId=9207393043473_149&requisitionId=9207393043473_149
+50 | Kinetic Vision | Web and Cloud Co-op | Cincinnati, OH | https://go.vansh.nyc/2dn
+50 | Woven by Toyota | Software Engineer, Full Stack Intern | Ann Arbor, MI | https://go.vansh.nyc/2ds
+50 | Qualitest | Software Development Intern | Remote (US), United States | https://go.vansh.nyc/2dy
 49 | Jack Henry | AI Platform Support Engineer Intern | Allen, TX, Springfield, MO | https://jackhenry.avature.net/careers/JobDetail/17712
 49 | DC Water | Water Infrastructure Intern | Washington, DC | https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407
 49 | DC Water | Water Infrastructure Intern | Washington, DC | https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406
+49 | DC Water | Water Infrastructure Intern | Washington, DC | https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404
+49 | DC Water | Water Infrastructure Intern - Water Infrastructure | Washington, DC | https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405
+49 | DC Water | GeoAI Infrastructure Resilience Intern | Washington, DC | https://go.vansh.nyc/2dc
+46 | Loop | AI Software Engineer Intern | Chicago, IL | https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1
+46 | Loop | AI Software Engineer Intern | SF | https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
-fc07d9093477e3 | Nuro | 2027 Summer Intern, Embedded Software Engineer | https://nuro.ai/careersitem?gh_jid=8470421
 f511eee61d1a1d | Qualcomm | Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams | https://qualcomm.eightfold.ai/careers/job/446723037891
 7a811e25384451 | Qualcomm | Machine Learning / AI Engineer Intern, Government Technologies | https://go.vansh.nyc/2cC
 ad386e2dd80d80 | NVIDIA | Developer Relations Manager Intern - CSP Team - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048
 a4f92fb1c2a943 | ByteDance | Software Engineer Project Intern, AI Agent Security | https://go.vansh.nyc/28L
-0f04ac4690a551 | Brooks Running | AI & Data Innovation Intern | https://careers.brooksrunning.com/us/en/job/P-100099
+fc07d9093477e3 | Nuro | 2027 Summer Intern, Embedded Software Engineer | https://nuro.ai/careersitem?gh_jid=8470421
+0534e320acdb0e | Overwatch Imaging | Computer Vision Intern, Computer Vision/AI | https://go.vansh.nyc/2dW
 9ad3a1c3dfed79 | NODA AI | 2027 Summer Internship - NODA AI | https://jobs.ashbyhq.com/noda-ai/22ec91cc-ce2a-4967-ab55-46ccbb712be1
-5eb58800dacff3 | Kinetic Vision | Web and Cloud Co-op | https://go.vansh.nyc/2dn
-65cc84f5429f8f | Woven by Toyota | Software Engineer, Full Stack Intern | https://go.vansh.nyc/2ds
-bde2dd8c11f438 | Qualitest | Software Development Intern | https://go.vansh.nyc/2dy
 7eba018db42d20 | Avary.ai | Full-Stack Software Engineer Intern | https://app.dover.io/apply/job/f1cf1075-41dc-413b-bf24-eee80a9a17b0/
 1575c96ba7119c | TikTok | Platform & Automation - Project Intern - TikTok AI Data Service and Operations - 2027 Start | https://lifeattiktok.com/search/7716609901754370357
 8e3975157ea367 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589
 1cfef0d306738c | NVIDIA | Technical Marketing Engineer Intern - Physical AI | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675
 d475c403f298f1 | Adobe | GTM AI Engineer Intern | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
+0bf06b2cd06194 | Siemens | Infrastructure & Security Software Engineer Intern - Electronic Board Systems | https://siemens.avature.net/en_US/externaljobs/JobDetail/532871
+14b04259ef9330 | ICCU | Software Development Intern | https://go.vansh.nyc/2dU
+2a0a888c806e8b | ICCU | Software Development Intern | https://go.vansh.nyc/2dV
