@@ -1,48 +1,48 @@
-scan at 2027-01-01 20:24 UTC
-total 2513 (swe 1779, ml 734, web finds 0, added from candidates 0)
+scan at 2027-01-02 02:53 UTC
+total 2517 (swe 1784, ml 733, web finds 0, added from candidates 0)
 posted in last 24h: 3
-sources: SimplifyJobs list 948/1855; ATS feed (zshah101) 250/918; Vansh & Ouckah list 1076/2680; SpeedyApply SWE list 123/724; SpeedyApply AI list 83/874; Jobright SWE list 25/99; Zapply list 8/173
+sources: SimplifyJobs list 948/1856; ATS feed (zshah101) 251/923; Vansh & Ouckah list 1077/2683; SpeedyApply SWE list 123/724; SpeedyApply AI list 83/874; Jobright SWE list 27/99; Zapply list 8/173
 
 TOP NEW (last 72h) — score | company | title | location | url
 66 | Adidas | AI & Automation Engineering Intern - Software Engineering | Portland, OR | https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors
-62 | Nuro | 2027 Summer Intern, Embedded Software Engineer | Mountain View, California (HQ) | https://nuro.ai/careersitem?gh_jid=8470421
 56 | The Church of Jesus Christ of Latter-day Saints | Software Engineer Technical Intern | Riverton, UT, Lehi, UT | https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280
+56 | Nuro | 2027 Summer Intern, Embedded Software Engineer | Mountain View, California (HQ) | https://nuro.ai/careersitem?gh_jid=8470421
 56 | SetPoint Medical | Quality - Software Validation Internship/Co-Op | Valencia, CA | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746207
-52 | Brooks Running | AI & Data Innovation Intern | Seattle, WA | https://careers.brooksrunning.com/us/en/job/P-100099
 52 | Overwatch Imaging | Computer Vision Intern, Computer Vision/AI | Hood River, OR | https://go.vansh.nyc/2dW
+52 | Applied Technical Services | Cyber Security Intern | Colorado Springs, CO | https://go.vansh.nyc/2e9
 52 | NODA AI | 2027 Summer Internship - NODA AI | Austin, TX +1 | https://jobs.ashbyhq.com/noda-ai/22ec91cc-ce2a-4967-ab55-46ccbb712be1
-50 | Kinetic Vision | Web and Cloud Co-op | Cincinnati, OH | https://go.vansh.nyc/2dn
-50 | Woven by Toyota | Software Engineer, Full Stack Intern | Ann Arbor, MI | https://go.vansh.nyc/2ds
-50 | Qualitest | Software Development Intern | Remote (US), United States | https://go.vansh.nyc/2dy
 50 | Avary.ai | Full-Stack Software Engineer Intern | United States | https://app.dover.io/apply/job/f1cf1075-41dc-413b-bf24-eee80a9a17b0/
 48 | Moog | Intern - Software Engineering | Torrance, CA | https://moog.wd5.myworkdayjobs.com/en-US/moog_external_career_site/job/Torrance-CA/Intern--Software-Engineering_R-26-22102
-46 | Loop | AI Software Engineer Intern | Chicago, IL | https://ats.rippling.com/loop/jobs/0919abc2-5aad-45ef-8139-da04aea0d0b1
-46 | Loop | AI Software Engineer Intern | SF | https://ats.rippling.com/loop/jobs/16667b24-c2c9-4d08-813c-00a8339ae706
-46 | Loop | AI Software Engineer Intern | NYC | https://ats.rippling.com/loop/jobs/7acccfe9-1876-46a5-b8d3-c83fd0451cbe
-46 | Kinetic Vision | Engineering Applications Development Co-op | Cincinnati, OH | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1
+46 | Brooks Running | AI & Data Innovation Intern | Seattle, WA | https://careers.brooksrunning.com/us/en/job/P-100099
 46 | ICCU | Software Development Intern | Meridian, ID | https://go.vansh.nyc/2dU
 46 | ICCU | Software Development Intern | Chubbuck, ID | https://go.vansh.nyc/2dV
 46 | Zingage | ‍ Software Engineer - Intern or Co-Op | New York City, NY | https://app.dover.io/apply/job/a55e79fc-1450-4b6b-966b-512c65eeaca3/
-44 | Genmab | Data Engineer and Analyst Intern, Databricks | Princeton, NJ | https://go.vansh.nyc/2dm
+44 | Kinetic Vision | Web and Cloud Co-op | Cincinnati, OH | https://go.vansh.nyc/2dn
+44 | Woven by Toyota | Software Engineer, Full Stack Intern | Ann Arbor, MI | https://go.vansh.nyc/2ds
+44 | Qualitest | Software Development Intern | Remote (US), United States | https://go.vansh.nyc/2dy
 43 | DC Water | Water Infrastructure Intern | Washington, DC | https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2407
 43 | DC Water | Water Infrastructure Intern | Washington, DC | https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2406
 43 | DC Water | Water Infrastructure Intern | Washington, DC | https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2404
 43 | DC Water | Water Infrastructure Intern - Water Infrastructure | Washington, DC | https://elxb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2405
 43 | DC Water | GeoAI Infrastructure Resilience Intern | Washington, DC | https://go.vansh.nyc/2dc
+42 | CNH Industrial | Firmware Software Intern | Oak Brook, IL | https://go.vansh.nyc/2dQ
+40 | Kinetic Vision | Engineering Applications Development Co-op | Cincinnati, OH | https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=7d3f164f-5454-4a9d-aee1-ca8a9f036741&jobId=9201321134702_1&requisitionId=9201321134702_1
+40 | Haemonetics | Internship - DevOps - Hybrid - Boston | Boston, MA | https://haemonetics.wd5.myworkdayjobs.com/en-US/hae/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353
+38 | Genmab | Data Engineer and Analyst Intern, Databricks | Princeton, NJ | https://go.vansh.nyc/2dm
 
 ELIGIBILITY NOT CHECKED YET (highest priority first) — id | company | title | url
 cf8ae97ae59437 | Adidas | AI & Automation Engineering Intern - Software Engineering | https://jobs.adidas-group.com/job/Portland-2027-US-Undergraduate-Internship-Software-Engineering-AI-&-Automation-Engineering-OR/1469945933/?ats=successfactors
 f511eee61d1a1d | Qualcomm | Government Technologies Machine Learning / AI Engineer Intern - Multiple Teams | https://qualcomm.eightfold.ai/careers/job/446723037891
 a4f92fb1c2a943 | ByteDance | Software Engineer Project Intern, AI Agent Security | https://go.vansh.nyc/28L
 7a811e25384451 | Qualcomm | Machine Learning / AI Engineer Intern, Government Technologies | https://go.vansh.nyc/2cC
-fc07d9093477e3 | Nuro | 2027 Summer Intern, Embedded Software Engineer | https://nuro.ai/careersitem?gh_jid=8470421
 1575c96ba7119c | TikTok | Platform & Automation - Project Intern - TikTok AI Data Service and Operations - 2027 Start | https://lifeattiktok.com/search/7716609901754370357
 8e3975157ea367 | NVIDIA | Treasury Accounting AI Solution Engineer Intern | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Treasury-Accounting-AI-Solution-Engineer-Intern---Summer-2027_JR2031589
 1cfef0d306738c | NVIDIA | Technical Marketing Engineer Intern - Physical AI | https://nvidia.wd5.myworkdayjobs.com/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/Technical-Marketing-Engineer-Intern--Physical-AI---Summer-2027_JR2031675
 d475c403f298f1 | Adobe | GTM AI Engineer Intern | https://adobe.wd5.myworkdayjobs.com/external_experienced/job/San-Jose/XMLNAME-2027-Intern---GTM-AI-Engineer-Intern_R173509
 ad386e2dd80d80 | NVIDIA | Developer Relations Manager Intern - CSP Team - Summer 2027 | https://nvidia.wd5.myworkdayjobs.com/en-US/nvidiaexternalcareersite/job/US-CA-Santa-Clara/Developer-Relations-Manager-Intern--CSP-Team---Summer-2027_JR2032048
 6115d75de745eb | The Church of Jesus Christ of Latter-day Saints | Software Engineer Technical Intern | https://epej.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/ChurchEmployment/job/379280
+fc07d9093477e3 | Nuro | 2027 Summer Intern, Embedded Software Engineer | https://nuro.ai/careersitem?gh_jid=8470421
 c31b0aedc69f27 | SetPoint Medical | Quality - Software Validation Internship/Co-Op | https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746207
-5a9d5d5c9e4d23 | Tesla | Software Engineer Intern - Robotaxi Experience | https://www.tesla.com/careers/search/job/293427
-d50a8108b50581 | Microsoft | Research Intern - Firmware Security | https://jobright.ai/jobs/info/6b367d58d5e448a481eb7b72
 11b7e772d66c6f | TikTok | AI/ML Infrastructure Engineer Intern - Data-Arch-Tiktok Live | https://lifeattiktok.com/search/7670876223732762933
+59bff9c0272244 | TikTok | Recommendation Architecture AI/ML Infrastructure Engineer Intern, Data-Arch-TikTok Live | https://go.vansh.nyc/18h
+33753ffe4f0f4b | TikTok | LLM Post-training Engineer Intern - Research & Product | https://lifeattiktok.com/search/7670285031018432773
